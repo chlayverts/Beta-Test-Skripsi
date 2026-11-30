@@ -133,6 +133,81 @@ Alamat service:
 
 Konfigurasi database default pada Docker menggunakan database `po_extraction`, user `po_user`, dan password `po_password`. Gunakan nilai berbeda untuk deployment nyata.
 
+## Menjalankan di Windows PowerShell
+
+Panduan ini ditujukan untuk Windows 10/11 dengan Docker Desktop yang sudah terpasang dan sedang berjalan.
+
+1. Buka **PowerShell** dan masuk ke folder project:
+
+   ```powershell
+   cd C:\lokasi\po-extraction-system
+   ```
+
+2. Buat file environment dari template:
+
+   ```powershell
+   Copy-Item .env.example .env
+   ```
+
+3. Buka `.env` menggunakan Notepad, lalu ubah minimal nilai secret:
+
+   ```powershell
+   notepad .env
+   ```
+
+   ```env
+   JWT_SECRET=ganti-dengan-secret-panjang-untuk-demo
+   ```
+
+   Jika ingin mencoba upload dengan provider LLM, isi juga `LLM_API_KEY`, `LLM_BASE_URL`, dan `LLM_MODEL`. Jangan commit file `.env` ke GitHub.
+
+4. Build dan jalankan service:
+
+   ```powershell
+   docker compose up --build
+   ```
+
+   Biarkan terminal ini tetap terbuka. Buka PowerShell kedua untuk perintah berikutnya.
+
+5. Jalankan migration dan seed data demo:
+
+   ```powershell
+   docker compose exec backend alembic upgrade head
+   docker compose exec backend python scripts/seed_demo.py
+   ```
+
+6. Buka alamat berikut di Chrome atau browser lain:
+
+   - Frontend: <http://localhost:3000>
+   - Backend API: <http://localhost:8000>
+   - Swagger UI: <http://localhost:8000/docs>
+
+7. Login menggunakan akun demo yang tersedia pada bagian [Akun demo](#akun-demo).
+
+Perintah PowerShell yang berguna:
+
+```powershell
+# Melihat log seluruh service
+docker compose logs -f
+
+# Melihat log backend saja
+docker compose logs -f backend
+
+# Menghentikan container tanpa menghapus data PostgreSQL
+docker compose down
+
+# Menjalankan ulang setelah perubahan Dockerfile atau dependency
+docker compose up --build
+```
+
+Perintah berikut menghapus volume database dan seluruh data PostgreSQL lokal, sehingga gunakan hanya jika ingin reset data demo:
+
+```powershell
+docker compose down -v
+```
+
+Jika muncul pesan bahwa Docker daemon tidak tersedia, buka Docker Desktop dan tunggu statusnya menjadi **Running**, kemudian ulangi `docker compose up --build`. Jika port `3000` atau `8000` sedang digunakan, hentikan aplikasi yang memakai port tersebut atau sesuaikan port pada konfigurasi Docker Compose.
+
 ## Menjalankan secara lokal
 
 ### Backend
