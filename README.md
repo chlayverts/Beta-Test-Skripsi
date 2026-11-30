@@ -417,12 +417,6 @@ Laporan black-box yang dihasilkan berada pada:
 - [`docs/testing/blackbox_results.json`](docs/testing/blackbox_results.json)
 - [`docs/testing/blackbox_results.md`](docs/testing/blackbox_results.md)
 
-Jalankan dari root repository:
-
-```bash
-docker compose -f docker-compose.test.yml up --build --exit-code-from e2e-tests e2e-tests
-```
-
 Perintah tersebut akan menjalankan urutan berikut:
 
 1. Menyalakan PostgreSQL test dan menunggu healthcheck.
