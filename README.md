@@ -1,5 +1,16 @@
 # Beta Test Skripsi — Sistem Ekstraksi Purchase Order
 
+![Status](https://img.shields.io/badge/status-prototype%20ready%20for%20demo-success)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-REST%20API-009688?logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-14-000000?logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-database-4169E1?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
+
+![Frontend Build](https://img.shields.io/badge/frontend%20build-passing-success)
+![Black Box](https://img.shields.io/badge/black--box-9%2F9%20PASS-success)
+![Contract Test](https://img.shields.io/badge/contract%20test-4%20PASS%20%7C%201%20BLOCKED-yellow)
+
 Prototype aplikasi administrasi pengadaan berbasis web untuk mengekstraksi informasi **Purchase Order (PO)** menggunakan **Optical Character Recognition (OCR)** dan **Large Language Model (LLM)**.
 
 Project ini merupakan implementasi skripsi:
@@ -10,7 +21,7 @@ Metode pengembangan yang digunakan adalah **Prototyping**. Repository ini mencak
 
 > **Status:** prototype fungsional dan siap didemonstrasikan. Project belum diklaim sebagai sistem production-ready.
 
-## Fitur utama
+## 🚀 Fitur utama
 
 - Autentikasi JWT dengan role **admin** dan **staf pengadaan**.
 - Dashboard jumlah PO berdasarkan status, nilai PO bulan berjalan, dan PO terbaru.
@@ -25,7 +36,7 @@ Metode pengembangan yang digunakan adalah **Prototyping**. Repository ini mencak
 - Dataset 60 PO sintetis dalam format PDF/PNG dengan ground truth JSON.
 - Dokumentasi evaluasi, black-box testing, diagram Mermaid, dan naskah demo.
 
-## Teknologi
+## 🧰 Teknologi
 
 | Komponen | Teknologi |
 |---|---|
@@ -57,7 +68,7 @@ FastAPI
           └── Storage file upload
 ```
 
-## Struktur repository
+## 📁 Struktur repository
 
 ```text
 .
@@ -85,7 +96,7 @@ Untuk menjalankan secara lokal:
 - Tesseract OCR dengan bahasa `ind` dan `eng`.
 - API key provider LLM yang kompatibel dengan API OpenAI, jika ingin menguji upload nyata.
 
-## Menjalankan dengan Docker
+## ⚙️ Menjalankan dengan Docker
 
 1. Salin konfigurasi contoh dan isi secret lokal:
 
@@ -178,7 +189,7 @@ Ganti password dan `JWT_SECRET` sebelum deployment. Jangan menyimpan `.env` atau
 
 Dokumentasi interaktif seluruh endpoint tersedia melalui Swagger UI pada `/docs`.
 
-## Hasil evaluasi utama
+## 📊 Hasil evaluasi utama
 
 Angka berikut berasal dari eksekusi dataset dan tidak diestimasi:
 
@@ -196,7 +207,7 @@ Angka berikut berasal dari eksekusi dataset dan tidak diestimasi:
 
 PaddleOCR belum memiliki metrik valid karena runtime PaddlePaddle mengalami SIGSEGV pada environment pengujian. PostgreSQL integration test dan provider LLM end-to-end juga berstatus **BLOCKED** ketika dependency staging tidak tersedia. Skor SUS belum dicantumkan karena belum ada respons responden.
 
-## Menjalankan pengujian
+## 🧪 Menjalankan pengujian
 
 ### Frontend build
 
@@ -229,7 +240,7 @@ Hasil evaluasi tersimpan di:
 - `backend/eval/extraction_results/`
 - `docs/evaluation/`
 
-## Dokumentasi skripsi
+## 📚 Dokumentasi skripsi
 
 - [Bab 4 — Hasil dan Pembahasan](docs/bab4_hasil_dan_pembahasan.md) · [PDF](docs/bab4_hasil_dan_pembahasan.pdf)
 - [Bab 5 — Kesimpulan dan Saran](docs/bab5_kesimpulan_dan_saran.md) · [PDF](docs/bab5_kesimpulan_dan_saran.pdf)
