@@ -453,6 +453,79 @@ Hasil evaluasi tersimpan di:
 - `backend/eval/extraction_results/`
 - `docs/evaluation/`
 
+## Troubleshooting Docker
+
+Gunakan urutan berikut jika project atau automated test mengalami error.
+
+### 1. Docker daemon tidak tersedia
+
+Pastikan Docker Desktop sudah berjalan, lalu periksa:
+
+```bash
+docker info
+docker compose version
+```
+
+Pada macOS, Docker Desktop dapat dibuka dengan `open -a Docker`. Pada Windows, buka Docker Desktop dari Start Menu dan tunggu statusnya menjadi **Running**.
+
+### 2. Periksa konfigurasi dan status container
+
+```bash
+docker compose config
+docker compose ps
+docker compose logs --tail=100 backend
+docker compose logs --tail=100 db
+docker compose logs --tail=100 frontend
+```
+
+Untuk stack testing:
+
+```bash
+docker compose -f docker-compose.test.yml ps
+docker compose -f docker-compose.test.yml logs --tail=100 backend-tests
+docker compose -f docker-compose.test.yml logs --tail=100 e2e-tests
+```
+
+### 3. Port sudah digunakan
+
+Project menggunakan port `3000` untuk frontend, `8000` untuk backend, dan `5432` untuk PostgreSQL. Hentikan aplikasi lain yang memakai port tersebut, atau ubah pemetaan port pada Compose. Di Windows, periksa dengan `netstat -ano | findstr :3000`; di macOS/Linux, gunakan `lsof -i :3000`.
+
+### 4. Database atau migration gagal
+
+Periksa log database, lalu jalankan migration dan seed ulang:
+
+```bash
+docker compose logs db
+docker compose exec backend alembic upgrade head
+docker compose exec backend python scripts/seed_demo.py
+```
+
+Jika database demo boleh dihapus dan dibuat ulang:
+
+```bash
+docker compose down --volumes --remove-orphans
+docker compose up --build -d
+docker compose exec backend alembic upgrade head
+docker compose exec backend python scripts/seed_demo.py
+```
+
+Perintah `down --volumes` bersifat destruktif terhadap data PostgreSQL lokal.
+
+### 5. Frontend atau Playwright gagal
+
+Pastikan frontend sudah selesai startup, kemudian lihat log service. Untuk automated test, ulangi dari environment bersih:
+
+```bash
+docker compose -f docker-compose.test.yml down --volumes --remove-orphans
+docker compose -f docker-compose.test.yml up --build --exit-code-from e2e-tests e2e-tests
+```
+
+Test dianggap berhasil jika exit code adalah `0` dan output menampilkan `BLACKBOX 9/9 PASS`. Jika MacBook Apple Silicon mengalami masalah arsitektur image, perbarui Docker Desktop dan periksa arsitektur dengan `uname -m`; jangan menambahkan `platform: linux/amd64` kecuali diminta oleh error yang muncul.
+
+### 6. Informasi saat meminta bantuan
+
+Kirim output `docker version`, `docker compose version`, `docker compose ps`, dan log yang relevan. Jangan membagikan isi `.env`, API key, password database, atau JWT secret.
+
 ## 📚 Dokumentasi skripsi
 
 - [Bab 4 — Hasil dan Pembahasan](docs/bab4_hasil_dan_pembahasan.md) · [PDF](docs/bab4_hasil_dan_pembahasan.pdf)
