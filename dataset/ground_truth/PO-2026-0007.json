@@ -1,0 +1,48 @@
+{
+  "no_po": "PO-2026-0007",
+  "tanggal_po": "2026-01-23",
+  "vendor": "PT Nusantara Teknologi",
+  "vendor_alamat": "Jl. Contoh No. 16, Jakarta",
+  "termin_pembayaran": "50% di muka, 50% setelah pengiriman",
+  "tanggal_pengiriman": "2026-02-07",
+  "subtotal": 46520000,
+  "ppn": 0,
+  "total": 46520000,
+  "status": "uploaded",
+  "layout": "header-kanan-tanpa-garis",
+  "noise": {
+    "blur": false,
+    "rotasi_derajat": 0,
+    "kontras_rendah": false
+  },
+  "items": [
+    {
+      "nama_barang": "Lemari arsip besi",
+      "qty": 7,
+      "satuan": "unit",
+      "harga_satuan": 2350000,
+      "subtotal": 16450000
+    },
+    {
+      "nama_barang": "Monitor LED 24 inci",
+      "qty": 8,
+      "satuan": "unit",
+      "harga_satuan": 2150000,
+      "subtotal": 17200000
+    },
+    {
+      "nama_barang": "Laptop bisnis 14 inci",
+      "qty": 1,
+      "satuan": "unit",
+      "harga_satuan": 12500000,
+      "subtotal": 12500000
+    },
+    {
+      "nama_barang": "Tinta printer hitam",
+      "qty": 2,
+      "satuan": "botol",
+      "harga_satuan": 185000,
+      "subtotal": 370000
+    }
+  ]
+}

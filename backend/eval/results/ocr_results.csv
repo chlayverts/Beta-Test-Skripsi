@@ -1,0 +1,241 @@
+file,engine,preprocessing,cer,wer,elapsed_ms,source_type,error
+PO-2026-0001.png,tesseract,False,0.59574468,0.76363636,844.00000000,image,
+PO-2026-0002.png,tesseract,False,0.55641026,0.72131148,687.00000000,image,
+PO-2026-0003.png,tesseract,False,0.53514739,0.75362319,756.00000000,image,
+PO-2026-0004.png,tesseract,False,0.51851852,0.71428571,804.00000000,image,
+PO-2026-0005.png,tesseract,False,0.63247863,0.74074074,691.00000000,image,
+PO-2026-0006.png,tesseract,False,0.55949367,0.75000000,686.00000000,image,
+PO-2026-0007.png,tesseract,False,0.52192982,0.71428571,762.00000000,image,
+PO-2026-0008.png,tesseract,False,0.51157895,0.73333333,750.00000000,image,
+PO-2026-0009.png,tesseract,False,0.58241758,0.72727273,687.00000000,image,
+PO-2026-0010.png,tesseract,False,0.61111111,0.72580645,776.00000000,image,
+PO-2026-0011.png,tesseract,False,0.52466368,0.73913043,718.00000000,image,
+PO-2026-0012.png,tesseract,False,0.51489362,0.74666667,960.00000000,image,
+PO-2026-0013.png,tesseract,False,0.59452055,0.76363636,698.00000000,image,
+PO-2026-0014.png,tesseract,False,0.57286432,0.81666667,817.00000000,image,
+PO-2026-0015.png,tesseract,False,0.56036446,0.71428571,778.00000000,image,
+PO-2026-0016.png,tesseract,False,0.51652893,0.71428571,777.00000000,image,
+PO-2026-0017.png,tesseract,False,0.58806818,0.70370370,638.00000000,image,
+PO-2026-0018.png,tesseract,False,0.58994709,0.81666667,690.00000000,image,
+PO-2026-0019.png,tesseract,False,0.52838428,0.71830986,792.00000000,image,
+PO-2026-0020.png,tesseract,False,0.54140127,0.74666667,841.00000000,image,
+PO-2026-0021.png,tesseract,False,0.57967033,0.74074074,659.00000000,image,
+PO-2026-0022.png,tesseract,False,0.55831266,0.68253968,773.00000000,image,
+PO-2026-0023.png,tesseract,False,0.54214123,0.75362319,844.00000000,image,
+PO-2026-0024.png,tesseract,False,0.51265823,0.73333333,806.00000000,image,
+PO-2026-0025.png,tesseract,False,0.63966480,0.72727273,687.00000000,image,
+PO-2026-0026.png,tesseract,False,0.56202532,0.76666667,691.00000000,image,
+PO-2026-0027.png,tesseract,False,0.52941176,0.71014493,849.00000000,image,
+PO-2026-0028.png,tesseract,False,0.52156057,0.75324675,864.00000000,image,
+PO-2026-0029.png,tesseract,False,0.53950954,0.70909091,741.00000000,image,
+PO-2026-0030.png,tesseract,False,0.60051546,0.75000000,751.00000000,image,
+PO-2026-0031.png,tesseract,False,0.52838428,0.71428571,744.00000000,image,
+PO-2026-0032.png,tesseract,False,0.50851064,0.72000000,777.00000000,image,
+PO-2026-0033.png,tesseract,False,0.59885387,0.77777778,674.00000000,image,
+PO-2026-0034.png,tesseract,False,0.58168317,0.79032258,847.00000000,image,
+PO-2026-0035.png,tesseract,False,0.55782313,0.71428571,804.00000000,image,
+PO-2026-0036.png,tesseract,False,0.50943396,0.73333333,782.00000000,image,
+PO-2026-0037.png,tesseract,False,0.58583106,0.72727273,696.00000000,image,
+PO-2026-0038.png,tesseract,False,0.59007833,0.83333333,714.00000000,image,
+PO-2026-0039.png,tesseract,False,0.51555556,0.70000000,772.00000000,image,
+PO-2026-0040.png,tesseract,False,0.53235908,0.71428571,985.00000000,image,
+PO-2026-0041.png,tesseract,False,0.57808219,0.74074074,671.00000000,image,
+PO-2026-0042.png,tesseract,False,0.55641026,0.72131148,689.00000000,image,
+PO-2026-0043.png,tesseract,False,0.52422907,0.71428571,743.00000000,image,
+PO-2026-0044.png,tesseract,False,0.51050420,0.73333333,784.00000000,image,
+PO-2026-0045.png,tesseract,False,0.60744986,0.74074074,716.00000000,image,
+PO-2026-0046.png,tesseract,False,0.56543210,0.72580645,739.00000000,image,
+PO-2026-0047.png,tesseract,False,0.51910112,0.72463768,755.00000000,image,
+PO-2026-0048.png,tesseract,False,0.52210526,0.78666667,812.00000000,image,
+PO-2026-0049.png,tesseract,False,0.58355438,0.71428571,727.00000000,image,
+PO-2026-0050.png,tesseract,False,0.60880829,0.75000000,757.00000000,image,
+PO-2026-0051.png,tesseract,False,0.52702703,0.73913043,720.00000000,image,
+PO-2026-0052.png,tesseract,False,0.51666667,0.70129870,766.00000000,image,
+PO-2026-0053.png,tesseract,False,0.55649718,0.72222222,791.00000000,image,
+PO-2026-0054.png,tesseract,False,0.55276382,0.76666667,689.00000000,image,
+PO-2026-0055.png,tesseract,False,0.55973451,0.70422535,813.00000000,image,
+PO-2026-0056.png,tesseract,False,0.52742616,0.77333333,946.00000000,image,
+PO-2026-0057.png,tesseract,False,0.59428571,0.70370370,631.00000000,image,
+PO-2026-0058.png,tesseract,False,0.59278351,0.79032258,714.00000000,image,
+PO-2026-0059.png,tesseract,False,0.52348993,0.72857143,748.00000000,image,
+PO-2026-0060.png,tesseract,False,0.54352442,0.74666667,836.00000000,image,
+PO-2026-0001.png,tesseract,True,0.57180851,0.92727273,758.00000000,image,
+PO-2026-0002.png,tesseract,True,0.51025641,0.86885246,700.00000000,image,
+PO-2026-0003.png,tesseract,True,0.45351474,0.79710145,822.00000000,image,
+PO-2026-0004.png,tesseract,True,0.55144033,1.01298701,797.00000000,image,
+PO-2026-0005.png,tesseract,True,0.61538462,0.85185185,702.00000000,image,
+PO-2026-0006.png,tesseract,True,0.58481013,1.01666667,657.00000000,image,
+PO-2026-0007.png,tesseract,True,0.46052632,0.88571429,844.00000000,image,
+PO-2026-0008.png,tesseract,True,0.51157895,0.86666667,835.00000000,image,
+PO-2026-0009.png,tesseract,True,0.59890110,0.92727273,636.00000000,image,
+PO-2026-0010.png,tesseract,True,0.64646465,0.95161290,821.00000000,image,
+PO-2026-0011.png,tesseract,True,0.54260090,1.00000000,715.00000000,image,
+PO-2026-0012.png,tesseract,True,0.54255319,1.02666667,864.00000000,image,
+PO-2026-0013.png,tesseract,True,0.47123288,0.76363636,717.00000000,image,
+PO-2026-0014.png,tesseract,True,0.46231156,0.76666667,785.00000000,image,
+PO-2026-0015.png,tesseract,True,0.52619590,0.70000000,817.00000000,image,
+PO-2026-0016.png,tesseract,True,0.54545455,1.05194805,803.00000000,image,
+PO-2026-0017.png,tesseract,True,0.51704545,0.85185185,715.00000000,image,
+PO-2026-0018.png,tesseract,True,0.49206349,0.85000000,758.00000000,image,
+PO-2026-0019.png,tesseract,True,0.53711790,0.97183099,740.00000000,image,
+PO-2026-0020.png,tesseract,True,0.57112527,0.93333333,890.00000000,image,
+PO-2026-0021.png,tesseract,True,0.59890110,0.96296296,607.00000000,image,
+PO-2026-0022.png,tesseract,True,0.56327543,0.92063492,724.00000000,image,
+PO-2026-0023.png,tesseract,True,0.55353075,1.04347826,900.00000000,image,
+PO-2026-0024.png,tesseract,True,0.53375527,1.02666667,785.00000000,image,
+PO-2026-0025.png,tesseract,True,0.61731844,0.87272727,709.00000000,image,
+PO-2026-0026.png,tesseract,True,0.57974684,1.00000000,651.00000000,image,
+PO-2026-0027.png,tesseract,True,0.50678733,0.98550725,886.00000000,image,
+PO-2026-0028.png,tesseract,True,0.45379877,0.88311688,886.00000000,image,
+PO-2026-0029.png,tesseract,True,0.55585831,0.85454545,671.00000000,image,
+PO-2026-0030.png,tesseract,True,0.61597938,0.96666667,801.00000000,image,
+PO-2026-0031.png,tesseract,True,0.54366812,0.97142857,744.00000000,image,
+PO-2026-0032.png,tesseract,True,0.45106383,0.93333333,891.00000000,image,
+PO-2026-0033.png,tesseract,True,0.47277937,0.70370370,702.00000000,image,
+PO-2026-0034.png,tesseract,True,0.55198020,0.95161290,789.00000000,image,
+PO-2026-0035.png,tesseract,True,0.57596372,0.85714286,843.00000000,image,
+PO-2026-0036.png,tesseract,True,0.50733753,0.97333333,817.00000000,image,
+PO-2026-0037.png,tesseract,True,0.52588556,0.94545455,747.00000000,image,
+PO-2026-0038.png,tesseract,True,0.48302872,0.81666667,730.00000000,image,
+PO-2026-0039.png,tesseract,True,0.52666667,0.94285714,745.00000000,image,
+PO-2026-0040.png,tesseract,True,0.52609603,0.80519481,1039.00000000,image,
+PO-2026-0041.png,tesseract,True,0.59726027,0.96296296,796.00000000,image,
+PO-2026-0042.png,tesseract,True,0.50769231,0.85245902,719.00000000,image,
+PO-2026-0043.png,tesseract,True,0.54405286,0.88571429,835.00000000,image,
+PO-2026-0044.png,tesseract,True,0.54201681,1.04000000,796.00000000,image,
+PO-2026-0045.png,tesseract,True,0.63610315,0.90740741,810.00000000,image,
+PO-2026-0046.png,tesseract,True,0.59259259,1.00000000,686.00000000,image,
+PO-2026-0047.png,tesseract,True,0.48314607,0.94202899,866.00000000,image,
+PO-2026-0048.png,tesseract,True,0.44000000,0.84000000,887.00000000,image,
+PO-2026-0049.png,tesseract,True,0.60212202,0.92857143,643.00000000,image,
+PO-2026-0050.png,tesseract,True,0.58290155,0.83333333,803.00000000,image,
+PO-2026-0051.png,tesseract,True,0.54504505,1.00000000,713.00000000,image,
+PO-2026-0052.png,tesseract,True,0.44583333,0.92207792,896.00000000,image,
+PO-2026-0053.png,tesseract,True,0.61864407,0.94444444,691.00000000,image,
+PO-2026-0054.png,tesseract,True,0.57788945,0.98333333,691.00000000,image,
+PO-2026-0055.png,tesseract,True,0.57964602,0.88732394,836.00000000,image,
+PO-2026-0056.png,tesseract,True,0.53797468,1.00000000,888.00000000,image,
+PO-2026-0057.png,tesseract,True,0.53142857,0.83333333,677.00000000,image,
+PO-2026-0058.png,tesseract,True,0.48711340,0.83870968,817.00000000,image,
+PO-2026-0059.png,tesseract,True,0.53914989,0.97142857,733.00000000,image,
+PO-2026-0060.png,tesseract,True,0.57749469,0.93333333,871.00000000,image,
+PO-2026-0001.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0002.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0003.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0004.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0005.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0006.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0007.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0008.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0009.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0010.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0011.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0012.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0013.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0014.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0015.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0016.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0017.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0018.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0019.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0020.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0021.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0022.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0023.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0024.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0025.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0026.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0027.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0028.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0029.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0030.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0031.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0032.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0033.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0034.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0035.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0036.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0037.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0038.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0039.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0040.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0041.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0042.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0043.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0044.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0045.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0046.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0047.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0048.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0049.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0050.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0051.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0052.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0053.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0054.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0055.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0056.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0057.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0058.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0059.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0060.png,paddleocr,False,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0001.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0002.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0003.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0004.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0005.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0006.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0007.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0008.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0009.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0010.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0011.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0012.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0013.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0014.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0015.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0016.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0017.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0018.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0019.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0020.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0021.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0022.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0023.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0024.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0025.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0026.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0027.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0028.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0029.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0030.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0031.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0032.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0033.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0034.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0035.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0036.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0037.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0038.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0039.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0040.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0041.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0042.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0043.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0044.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0045.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0046.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0047.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0048.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0049.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0050.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0051.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0052.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0053.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0054.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0055.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0056.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0057.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0058.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0059.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"
+PO-2026-0060.png,paddleocr,True,,,,unavailable,"PaddleOCR preflight gagal (returncode=-11): [32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/home/ubuntu/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m"

@@ -1,0 +1,34 @@
+{
+  "no_po": "PO-2026-0045",
+  "tanggal_po": "2026-05-17",
+  "vendor": "PT Cipta Sarana Abadi",
+  "vendor_alamat": "Jl. Contoh No. 54, Jakarta",
+  "termin_pembayaran": "30 hari setelah invoice",
+  "tanggal_pengiriman": "2026-06-04",
+  "subtotal": 14525000,
+  "ppn": 0,
+  "total": 14525000,
+  "status": "uploaded",
+  "layout": "dua-kolom-mono",
+  "noise": {
+    "blur": false,
+    "rotasi_derajat": -1.5,
+    "kontras_rendah": false
+  },
+  "items": [
+    {
+      "nama_barang": "Kabel HDMI 2 meter",
+      "qty": 5,
+      "satuan": "unit",
+      "harga_satuan": 85000,
+      "subtotal": 425000
+    },
+    {
+      "nama_barang": "Lemari arsip besi",
+      "qty": 6,
+      "satuan": "unit",
+      "harga_satuan": 2350000,
+      "subtotal": 14100000
+    }
+  ]
+}

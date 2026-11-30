@@ -1,0 +1,50 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-po_extraction}
+      POSTGRES_USER: ${POSTGRES_USER:-po_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-po_password}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER:-po_user} -d $${POSTGRES_DB:-po_extraction}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://$${POSTGRES_USER:-po_user}:$${POSTGRES_PASSWORD:-po_password}@db:5432/$${POSTGRES_DB:-po_extraction}
+      LLM_PROVIDER: $${LLM_PROVIDER:-openai_compatible}
+      LLM_MODEL: $${LLM_MODEL:-gpt-6-luna}
+      LLM_API_KEY: $${LLM_API_KEY:-}
+      LLM_BASE_URL: $${LLM_BASE_URL:-}
+      LLM_TIMEOUT_SECONDS: $${LLM_TIMEOUT_SECONDS:-120}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+      - ./dataset:/dataset:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8000
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+      - /app/.next
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:

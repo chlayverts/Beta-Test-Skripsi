@@ -1,0 +1,28 @@
+{
+  "project": "Sistem Ekstraksi Purchase Order",
+  "release_stage": 9,
+  "status": "prototype-ready-for-demo",
+  "verified": {
+    "frontend_build": "PASS",
+    "frontend_blackbox": "9/9 PASS",
+    "backend_compile": "PASS",
+    "backend_contract": "4 PASS, 1 BLOCKED",
+    "ocr_tesseract": "60 documents, 0 runtime errors",
+    "ocr_paddleocr": "BLOCKED: PaddlePaddle SIGSEGV"
+  },
+  "documents": [
+    "docs/bab4_hasil_dan_pembahasan.md",
+    "docs/bab5_kesimpulan_dan_saran.md",
+    "docs/black_box_testing.md",
+    "docs/tahap6_integration.md",
+    "docs/tahap9_final_release.md",
+    "docs/demo_script.md",
+    "docs/finalisasi_skripsi.md"
+  ],
+  "known_blockers": [
+    "PostgreSQL integration requires staging TEST_DATABASE_URL",
+    "LLM endpoint integration requires configured provider",
+    "PaddleOCR runtime requires compatible PaddlePaddle environment",
+    "SUS score requires real respondents"
+  ]
+}

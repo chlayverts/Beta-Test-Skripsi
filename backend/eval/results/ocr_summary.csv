@@ -1,0 +1,5 @@
+engine,preprocessing,documents,mean_cer,mean_wer,median_elapsed_ms,errors
+paddleocr,False,60,,,,60
+paddleocr,True,60,,,,60
+tesseract,False,60,0.55533876,0.73839699,755.50000000,0
+tesseract,True,60,0.54039858,0.91575715,787.00000000,0

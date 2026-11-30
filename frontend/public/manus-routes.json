@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Dashboard"},{"path":"/login","title":"Login"},{"path":"/dashboard","title":"Dashboard"},{"path":"/upload","title":"Upload PO"},{"path":"/purchase-orders","title":"Daftar PO"},{"path":"/purchase-orders/:id","title":"Review PO"},{"path":"/vendors","title":"Master Vendor"}]}

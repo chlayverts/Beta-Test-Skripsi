@@ -1,0 +1,34 @@
+{
+  "no_po": "PO-2026-0037",
+  "tanggal_po": "2026-04-23",
+  "vendor": "PT Nusantara Teknologi",
+  "vendor_alamat": "Jl. Contoh No. 46, Jakarta",
+  "termin_pembayaran": "50% di muka, 50% setelah pengiriman",
+  "tanggal_pengiriman": "2026-05-08",
+  "subtotal": 24650000,
+  "ppn": 0,
+  "total": 24650000,
+  "status": "uploaded",
+  "layout": "header-kanan-tanpa-garis",
+  "noise": {
+    "blur": false,
+    "rotasi_derajat": 0,
+    "kontras_rendah": true
+  },
+  "items": [
+    {
+      "nama_barang": "Lemari arsip besi",
+      "qty": 5,
+      "satuan": "unit",
+      "harga_satuan": 2350000,
+      "subtotal": 11750000
+    },
+    {
+      "nama_barang": "Monitor LED 24 inci",
+      "qty": 6,
+      "satuan": "unit",
+      "harga_satuan": 2150000,
+      "subtotal": 12900000
+    }
+  ]
+}

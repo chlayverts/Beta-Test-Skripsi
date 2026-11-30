@@ -1,0 +1,5 @@
+engine,preprocessing,Dokumen,CER rata-rata,WER rata-rata,Median waktu (ms),Error
+paddleocr,False,60,,,,60
+paddleocr,True,60,,,,60
+tesseract,False,60,0.55533876,0.73839699,755.5,0
+tesseract,True,60,0.54039858,0.91575715,787.0,0

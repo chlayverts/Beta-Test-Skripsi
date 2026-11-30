@@ -1,0 +1,41 @@
+{
+  "no_po": "PO-2026-0046",
+  "tanggal_po": "2026-05-20",
+  "vendor": "UD Berkah Jaya",
+  "vendor_alamat": "Jl. Contoh No. 55, Jakarta",
+  "termin_pembayaran": "50% di muka, 50% setelah pengiriman",
+  "tanggal_pengiriman": "2026-06-03",
+  "subtotal": 26665000,
+  "ppn": 2933150,
+  "total": 29598150,
+  "status": "uploaded",
+  "layout": "header-kiri-bergaris",
+  "noise": {
+    "blur": false,
+    "rotasi_derajat": 0,
+    "kontras_rendah": true
+  },
+  "items": [
+    {
+      "nama_barang": "Router jaringan dual band",
+      "qty": 6,
+      "satuan": "unit",
+      "harga_satuan": 725000,
+      "subtotal": 4350000
+    },
+    {
+      "nama_barang": "Map folder biru",
+      "qty": 7,
+      "satuan": "pak",
+      "harga_satuan": 45000,
+      "subtotal": 315000
+    },
+    {
+      "nama_barang": "Meja kerja modular",
+      "qty": 8,
+      "satuan": "unit",
+      "harga_satuan": 2750000,
+      "subtotal": 22000000
+    }
+  ]
+}

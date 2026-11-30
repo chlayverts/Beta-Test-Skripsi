@@ -1,0 +1,5 @@
+method,prompt_version,macro_f1,exact_match_rate,mean_elapsed_ms,errors,label
+llm,few_shot,0.944999999,0.4,4022.0,0,LLM few shot
+llm,indonesian_rules,0.928333332,0.35,4157.05,0,LLM indonesian rules
+llm,zero_shot,0.944999999,0.41666667,3991.3,0,LLM zero shot
+regex,,0.602492997,0.0,781.5,0,Regex

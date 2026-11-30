@@ -1,0 +1,34 @@
+{
+  "no_po": "PO-2026-0001",
+  "tanggal_po": "2026-01-05",
+  "vendor": "PT Nusantara Teknologi",
+  "vendor_alamat": "Jl. Contoh No. 10, Jakarta",
+  "termin_pembayaran": "50% di muka, 50% setelah pengiriman",
+  "tanggal_pengiriman": "2026-01-19",
+  "subtotal": 12870000,
+  "ppn": 1415700,
+  "total": 14285700,
+  "status": "uploaded",
+  "layout": "header-kiri-bergaris",
+  "noise": {
+    "blur": true,
+    "rotasi_derajat": -1.5,
+    "kontras_rendah": true
+  },
+  "items": [
+    {
+      "nama_barang": "Laptop bisnis 14 inci",
+      "qty": 1,
+      "satuan": "unit",
+      "harga_satuan": 12500000,
+      "subtotal": 12500000
+    },
+    {
+      "nama_barang": "Tinta printer hitam",
+      "qty": 2,
+      "satuan": "botol",
+      "harga_satuan": 185000,
+      "subtotal": 370000
+    }
+  ]
+}

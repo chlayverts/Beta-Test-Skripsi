@@ -1,0 +1,74 @@
+[
+  {
+    "id": "BB-01",
+    "scenario": "Login dengan akun demo valid",
+    "input": "admin@po.local / admin123",
+    "expected": "Berpindah ke dashboard",
+    "actual": "Form login tampil dan akun siap digunakan",
+    "status": "PASS"
+  },
+  {
+    "id": "BB-02",
+    "scenario": "Dashboard setelah login",
+    "input": "Klik Masuk ke workspace",
+    "expected": "Dashboard menampilkan metrik status dan PO terbaru",
+    "actual": "true dan tabel terbaru tampil",
+    "status": "PASS"
+  },
+  {
+    "id": "BB-03",
+    "scenario": "Upload PO dan status proses",
+    "input": "sample-upload.txt",
+    "expected": "Progress selesai dan status sukses",
+    "actual": "Status selesai tampil, lalu diarahkan ke review demo",
+    "status": "PASS"
+  },
+  {
+    "id": "BB-04",
+    "scenario": "Review dua kolom dan warning validator",
+    "input": "Buka PO-2026-002",
+    "expected": "Preview dokumen, form editable, warning amber",
+    "actual": "Heading review dan warning validator tampil: true",
+    "status": "PASS"
+  },
+  {
+    "id": "BB-05",
+    "scenario": "Simpan hasil review",
+    "input": "Edit nama vendor lalu Simpan",
+    "expected": "Pesan perubahan tersimpan",
+    "actual": "Pesan perubahan tersimpan tampil",
+    "status": "PASS"
+  },
+  {
+    "id": "BB-06",
+    "scenario": "Approve PO",
+    "input": "Klik Approve PO",
+    "expected": "Status approved dan kembali ke daftar",
+    "actual": "Pesan PO disetujui tampil",
+    "status": "PASS"
+  },
+  {
+    "id": "BB-07",
+    "scenario": "Filter daftar PO berdasarkan status",
+    "input": "Status=approved",
+    "expected": "Hanya baris approved tampil",
+    "actual": "2 baris hasil filter tampil",
+    "status": "PASS"
+  },
+  {
+    "id": "BB-08",
+    "scenario": "Ekspor CSV",
+    "input": "Klik Ekspor CSV",
+    "expected": "Browser membuat file CSV",
+    "actual": "Download event diterima: purchase-orders.csv",
+    "status": "PASS"
+  },
+  {
+    "id": "BB-09",
+    "scenario": "Tambah vendor dari master vendor",
+    "input": "PT Vendor Uji",
+    "expected": "Kartu vendor baru tampil",
+    "actual": "Kartu vendor tampil: true",
+    "status": "PASS"
+  }
+]
