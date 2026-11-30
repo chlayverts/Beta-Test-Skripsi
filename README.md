@@ -384,6 +384,39 @@ Integration test PostgreSQL memerlukan environment staging dan `TEST_DATABASE_UR
 
 File [`docker-compose.test.yml`](docker-compose.test.yml) menyediakan environment test terisolasi yang terdiri dari PostgreSQL sementara, backend test, frontend test, dan container Playwright Chromium. Database memakai `tmpfs`, sehingga data test otomatis hilang ketika container dihentikan.
 
+#### Uji coba cepat
+
+Pastikan Docker Desktop sudah berjalan, lalu buka PowerShell di Windows atau Terminal di macOS/Linux pada root repository. Jalankan satu perintah berikut:
+
+```bash
+docker compose -f docker-compose.test.yml up --build --exit-code-from e2e-tests e2e-tests
+```
+
+Perintah tersebut menjalankan seluruh rangkaian automated test tanpa perlu menjalankan service utama secara manual. Tunggu sampai proses selesai. Testing dianggap berhasil apabila command berakhir dengan **exit code `0`** dan terminal menampilkan:
+
+```text
+BLACKBOX 9/9 PASS
+```
+
+Jika test gagal, periksa baris error pada terminal. Untuk melihat status atau log service dari terminal lain, gunakan:
+
+```bash
+docker compose -f docker-compose.test.yml ps
+docker compose -f docker-compose.test.yml logs backend-tests
+docker compose -f docker-compose.test.yml logs e2e-tests
+```
+
+Setelah testing selesai, bersihkan container, network, dan database sementara:
+
+```bash
+docker compose -f docker-compose.test.yml down --volumes --remove-orphans
+```
+
+Laporan black-box yang dihasilkan berada pada:
+
+- [`docs/testing/blackbox_results.json`](docs/testing/blackbox_results.json)
+- [`docs/testing/blackbox_results.md`](docs/testing/blackbox_results.md)
+
 Jalankan dari root repository:
 
 ```bash
