@@ -1,4 +1,4 @@
-# Beta Test Skripsi — Sistem Ekstraksi Purchase Order
+# Sistem Ekstraksi Informasi Purchase Order (LLM & OCR)
 
 ![Status](https://img.shields.io/badge/status-prototype%20ready%20for%20demo-success)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
@@ -167,7 +167,7 @@ Panduan ini ditujukan untuk Windows 10/11 dengan Docker Desktop yang sudah terpa
 1. Buka **PowerShell** dan masuk ke folder project:
 
    ```powershell
-   cd C:\lokasi\po-extraction-system
+   cd C:\lokasi\po-extraction-llm-ocr
    ```
 
 2. Buat file environment dari template:
@@ -242,7 +242,7 @@ Panduan ini berlaku untuk MacBook Intel maupun Apple Silicon seperti M1, M2, M3,
 1. Buka **Terminal** dan masuk ke folder project:
 
    ```bash
-   cd ~/po-extraction-system
+   cd ~/po-extraction-llm-ocr
    ```
 
 2. Jika Docker Desktop belum berjalan, buka melalui Terminal atau menu Applications:

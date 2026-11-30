@@ -1,5 +1,6 @@
 {
-  "project": "Sistem Ekstraksi Purchase Order",
+  "project": "Implementasi Large Language Model dan Optical Character Recognition untuk Ekstraksi Informasi Purchase Order pada Sistem Administrasi Pengadaan Berbasis Web",
+  "repository": "chlayverts/po-extraction-llm-ocr",
   "release_stage": 9,
   "status": "prototype-ready-for-demo",
   "dataset": {

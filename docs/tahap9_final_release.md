@@ -21,7 +21,7 @@ Dataset v2 telah diperluas menjadi 200 PO sintetis. Angka OCR dan ekstraksi yang
 | SUS usability study | PENDING | Belum ada respons responden |
 | Bab 4 | READY | Markdown dan PDF tersedia |
 | Bab 5 | READY | Markdown dan PDF tersedia |
-| Archive | READY | `po-extraction-system.tar.gz` |
+| Archive | READY | Arsip project dibuat dari repository `po-extraction-llm-ocr` |
 
 ## Pemeriksaan final yang dijalankan
 

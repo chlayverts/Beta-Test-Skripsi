@@ -1,4 +1,4 @@
-# ERD Sistem Ekstraksi Purchase Order
+# ERD Sistem Ekstraksi Informasi Purchase Order (LLM & OCR)
 
 ```mermaid
 erDiagram

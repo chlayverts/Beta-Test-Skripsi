@@ -30,7 +30,7 @@ from .ocr.preprocessing import PreprocessConfig
 from .schemas import DashboardSummary, HealthResponse, LoginRequest, POItemRead, PurchaseOrderRead, PurchaseOrderUpdate, TokenResponse, UserRead, VendorCreate, VendorRead
 
 logger = logging.getLogger(__name__)
-app = FastAPI(title='PO Extraction API', version='0.4.0', description='API administrasi purchase order dengan OCR dan LLM.')
+app = FastAPI(title='Sistem Ekstraksi Purchase Order API', version='0.4.0', description='API prototype fungsional untuk ekstraksi informasi purchase order menggunakan Large Language Model dan Optical Character Recognition.')
 app.add_middleware(CORSMiddleware, allow_origins=os.getenv('CORS_ORIGINS', 'http://localhost:3000').split(','), allow_credentials=True, allow_methods=['*'], allow_headers=['*'])
 STORAGE_DIR = Path(os.getenv('UPLOAD_DIR', Path(__file__).resolve().parents[2] / 'storage' / 'uploads'))
 STORAGE_DIR.mkdir(parents=True, exist_ok=True)
