@@ -133,6 +133,33 @@ Alamat service:
 
 Konfigurasi database default pada Docker menggunakan database `po_extraction`, user `po_user`, dan password `po_password`. Gunakan nilai berbeda untuk deployment nyata.
 
+### Environment variable
+
+Template lengkap tersedia pada [`.env.example`](.env.example). Untuk Docker Compose, file `.env` dibaca dari root repository. Jangan commit `.env` karena dapat berisi secret.
+
+| Variable | Wajib | Fungsi dan contoh |
+|---|---|---|
+| `POSTGRES_DB` | Docker | Nama database PostgreSQL, default `po_extraction` |
+| `POSTGRES_USER` | Docker | User PostgreSQL, default `po_user` |
+| `POSTGRES_PASSWORD` | Docker | Password PostgreSQL lokal, default `po_password`; ganti untuk deployment nyata |
+| `DATABASE_URL` | Lokal/backend | URL koneksi SQLAlchemy, misalnya `postgresql+psycopg://po_user:po_password@localhost:5432/po_extraction` |
+| `NEXT_PUBLIC_API_URL` | Frontend | URL backend yang dipanggil browser, default `http://localhost:8000` |
+| `JWT_SECRET` | Ya untuk deployment | Secret penandatangan JWT; gunakan nilai panjang dan acak |
+| `UPLOAD_DIR` | Opsional | Direktori penyimpanan file upload, default `./storage/uploads` saat lokal |
+| `CORS_ORIGINS` | Opsional | Daftar origin frontend dipisahkan koma, misalnya `http://localhost:3000` |
+| `LLM_PROVIDER` | LLM | Provider extractor, saat ini `openai_compatible` atau `openai` |
+| `LLM_MODEL` | LLM | Nama model provider, default `gpt-6-luna` |
+| `LLM_API_KEY` | LLM | API key provider untuk upload/ekstraksi nyata |
+| `LLM_BASE_URL` | LLM | Base URL provider OpenAI-compatible; kosong jika memakai default client |
+| `LLM_TIMEOUT_SECONDS` | LLM | Timeout request LLM dalam detik, default `120` |
+| `OPENAI_API_KEY` | Fallback opsional | API key fallback jika `LLM_API_KEY` kosong |
+| `OPENAI_API_BASE` | Fallback opsional | Base URL fallback jika `LLM_BASE_URL` kosong |
+| `TEST_DATABASE_URL` | Testing | URL database khusus integration test PostgreSQL; disediakan oleh `docker-compose.test.yml` |
+
+Prioritas konfigurasi LLM adalah `LLM_API_KEY` di atas `OPENAI_API_KEY`, dan `LLM_BASE_URL` di atas `OPENAI_API_BASE`. Jika seluruh API key kosong, aplikasi tetap dapat berjalan untuk login, dashboard demo, dan fitur yang tidak memanggil provider LLM, tetapi upload nyata yang membutuhkan ekstraksi LLM akan gagal dengan pesan konfigurasi.
+
+Untuk deployment produksi, jangan gunakan password PostgreSQL atau JWT secret default. Batasi `CORS_ORIGINS` ke domain frontend yang benar-benar digunakan dan gunakan object storage durable untuk `UPLOAD_DIR`.
+
 ## Menjalankan di Windows PowerShell
 
 Panduan ini ditujukan untuk Windows 10/11 dengan Docker Desktop yang sudah terpasang dan sedang berjalan.
