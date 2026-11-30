@@ -208,6 +208,84 @@ docker compose down -v
 
 Jika muncul pesan bahwa Docker daemon tidak tersedia, buka Docker Desktop dan tunggu statusnya menjadi **Running**, kemudian ulangi `docker compose up --build`. Jika port `3000` atau `8000` sedang digunakan, hentikan aplikasi yang memakai port tersebut atau sesuaikan port pada konfigurasi Docker Compose.
 
+## Menjalankan di macOS atau MacBook
+
+Panduan ini berlaku untuk MacBook Intel maupun Apple Silicon seperti M1, M2, M3, dan M4. Pastikan Docker Desktop for Mac sudah terpasang dan sedang berjalan. Pada Apple Silicon, gunakan versi Docker Desktop yang sesuai dengan arsitektur Mac dan aktifkan opsi **Rosetta** jika Docker Desktop memintanya untuk kompatibilitas image tertentu.
+
+1. Buka **Terminal** dan masuk ke folder project:
+
+   ```bash
+   cd ~/po-extraction-system
+   ```
+
+2. Jika Docker Desktop belum berjalan, buka melalui Terminal atau menu Applications:
+
+   ```bash
+   open -a Docker
+   ```
+
+   Tunggu sampai Docker Desktop menyatakan bahwa engine sudah berjalan.
+
+3. Buat file environment dari template:
+
+   ```bash
+   cp .env.example .env
+   nano .env
+   ```
+
+   Isi minimal secret berikut, lalu simpan dengan `Ctrl+O`, tekan `Enter`, dan keluar dengan `Ctrl+X`:
+
+   ```env
+   JWT_SECRET=ganti-dengan-secret-panjang-untuk-demo
+   ```
+
+   Jika ingin mencoba upload dengan provider LLM, isi juga `LLM_API_KEY`, `LLM_BASE_URL`, dan `LLM_MODEL`. File `.env` tidak boleh diunggah ke GitHub.
+
+4. Build dan jalankan service:
+
+   ```bash
+   docker compose up --build
+   ```
+
+   Biarkan Terminal ini tetap terbuka. Buka Terminal kedua untuk migration dan seed.
+
+5. Jalankan migration dan seed data demo:
+
+   ```bash
+   docker compose exec backend alembic upgrade head
+   docker compose exec backend python scripts/seed_demo.py
+   ```
+
+6. Buka alamat berikut di Safari, Chrome, atau browser lain:
+
+   - Frontend: <http://localhost:3000>
+   - Backend API: <http://localhost:8000>
+   - Swagger UI: <http://localhost:8000/docs>
+
+Perintah macOS yang berguna:
+
+```bash
+# Melihat log seluruh service
+docker compose logs -f
+
+# Melihat log backend saja
+docker compose logs -f backend
+
+# Menghentikan container tanpa menghapus data PostgreSQL
+docker compose down
+
+# Menjalankan ulang setelah perubahan Dockerfile atau dependency
+docker compose up --build
+```
+
+Untuk reset seluruh data PostgreSQL lokal, gunakan perintah berikut dengan hati-hati:
+
+```bash
+docker compose down -v
+```
+
+Jika muncul pesan `Cannot connect to the Docker daemon`, buka Docker Desktop dan tunggu engine siap. Jika MacBook menggunakan Apple Silicon dan ada masalah saat build image, periksa arsitektur dengan `uname -m`, pastikan Docker Desktop sudah diperbarui, lalu coba ulangi build. Konflik port `3000` atau `8000` dapat diselesaikan dengan menghentikan aplikasi yang sedang memakai port tersebut.
+
 ## Menjalankan secara lokal
 
 ### Backend
