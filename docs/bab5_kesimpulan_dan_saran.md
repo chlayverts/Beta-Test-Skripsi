@@ -23,7 +23,7 @@ Berdasarkan perancangan, implementasi, dan evaluasi sistem, dapat ditarik bebera
 
 ## 5.2 Keterbatasan Penelitian dan Sistem
 
-Penelitian menggunakan 60 dokumen sintetis sehingga distribusi layout dan noise belum sepenuhnya mewakili dokumen vendor nyata. PaddleOCR tidak menghasilkan metrik akibat kegagalan runtime PaddlePaddle pada environment pengujian. Evaluasi integrasi backend dengan PostgreSQL dan provider LLM juga belum dapat dijalankan karena keterbatasan environment sandbox.
+Angka evaluasi yang dilaporkan dalam bab ini berasal dari baseline 60 dokumen sintetis. Dataset v2 telah diperluas menjadi 200 dokumen, tetapi evaluasi ulang penuh terhadap 200 dokumen belum dijalankan sehingga belum boleh digunakan untuk menggantikan angka baseline pada bab ini. Distribusi layout dan noise sintetis juga belum sepenuhnya mewakili dokumen vendor nyata. PaddleOCR tidak menghasilkan metrik akibat kegagalan runtime PaddlePaddle pada environment pengujian. Evaluasi integrasi backend dengan PostgreSQL dan provider LLM juga belum dapat dijalankan karena keterbatasan environment sandbox.
 
 Exact match LLM zero-shot masih sebesar 41,67%, sehingga sistem membutuhkan pemeriksaan reviewer. Kesalahan paling sering pada subtotal item menunjukkan bahwa pembacaan tabel numerik masih menjadi tantangan. Penyimpanan file masih menggunakan direktori lokal prototype, bukan object storage durable. Selain itu, konfigurasi JWT, akun demo, rate limiting, rotasi secret, audit log lengkap, dan monitoring produksi masih perlu diperkuat.
 

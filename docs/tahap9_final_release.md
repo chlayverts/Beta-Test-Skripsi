@@ -6,6 +6,8 @@ Tahap 9 adalah tahap finalisasi project skripsi. Tidak ada jumlah tahap baku dar
 
 ## Status release
 
+Dataset v2 telah diperluas menjadi 200 PO sintetis. Angka OCR dan ekstraksi yang tercantum dalam release ini masih merupakan baseline dari 60 dokumen yang sudah dieksekusi sebelumnya; perluasan dataset tidak otomatis berarti evaluasi 200 dokumen sudah selesai.
+
 | Area | Status | Bukti |
 |---|---|---|
 | Backend FastAPI dan 21 route | PASS | Import FastAPI dan compile backend |
@@ -14,7 +16,7 @@ Tahap 9 adalah tahap finalisasi project skripsi. Tidak ada jumlah tahap baku dar
 | Backend contract test | PASS | 4 test lulus |
 | PostgreSQL integration | BLOCKED | PostgreSQL/TEST_DATABASE_URL tidak tersedia di sandbox |
 | LLM upload integration | BLOCKED | Provider belum dijalankan melalui staging endpoint |
-| OCR Tesseract | PASS | 60 dokumen, 0 runtime error |
+| OCR Tesseract | PASS | Baseline 60 dokumen, 0 runtime error |
 | OCR PaddleOCR | BLOCKED | PaddlePaddle SIGSEGV pada sandbox |
 | SUS usability study | PENDING | Belum ada respons responden |
 | Bab 4 | READY | Markdown dan PDF tersedia |

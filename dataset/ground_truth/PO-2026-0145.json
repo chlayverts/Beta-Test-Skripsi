@@ -1,0 +1,34 @@
+{
+  "no_po": "PO-2026-0145",
+  "tanggal_po": "2027-03-13",
+  "vendor": "PT Nusantara Teknologi",
+  "vendor_alamat": "Jl. Contoh No. 154, Jakarta",
+  "termin_pembayaran": "50% di muka, 50% setelah pengiriman",
+  "tanggal_pengiriman": "2027-03-31",
+  "subtotal": 4785000,
+  "ppn": 0,
+  "total": 4785000,
+  "status": "uploaded",
+  "layout": "dua-kolom-mono",
+  "noise": {
+    "blur": false,
+    "rotasi_derajat": 0,
+    "kontras_rendah": true
+  },
+  "items": [
+    {
+      "nama_barang": "Kabel HDMI 2 meter",
+      "qty": 1,
+      "satuan": "unit",
+      "harga_satuan": 85000,
+      "subtotal": 85000
+    },
+    {
+      "nama_barang": "Lemari arsip besi",
+      "qty": 2,
+      "satuan": "unit",
+      "harga_satuan": 2350000,
+      "subtotal": 4700000
+    }
+  ]
+}

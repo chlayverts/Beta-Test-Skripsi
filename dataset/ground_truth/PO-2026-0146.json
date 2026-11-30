@@ -1,0 +1,41 @@
+{
+  "no_po": "PO-2026-0146",
+  "tanggal_po": "2027-03-16",
+  "vendor": "CV Sumber Makmur",
+  "vendor_alamat": "Jl. Contoh No. 155, Jakarta",
+  "termin_pembayaran": "30 hari setelah invoice",
+  "tanggal_pengiriman": "2027-03-30",
+  "subtotal": 12585000,
+  "ppn": 1384350,
+  "total": 13969350,
+  "status": "uploaded",
+  "layout": "header-kiri-bergaris",
+  "noise": {
+    "blur": false,
+    "rotasi_derajat": 0,
+    "kontras_rendah": false
+  },
+  "items": [
+    {
+      "nama_barang": "Router jaringan dual band",
+      "qty": 2,
+      "satuan": "unit",
+      "harga_satuan": 725000,
+      "subtotal": 1450000
+    },
+    {
+      "nama_barang": "Map folder biru",
+      "qty": 3,
+      "satuan": "pak",
+      "harga_satuan": 45000,
+      "subtotal": 135000
+    },
+    {
+      "nama_barang": "Meja kerja modular",
+      "qty": 4,
+      "satuan": "unit",
+      "harga_satuan": 2750000,
+      "subtotal": 11000000
+    }
+  ]
+}

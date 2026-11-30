@@ -33,7 +33,7 @@ Metode pengembangan yang digunakan adalah **Prototyping**. Repository ini mencak
 - Daftar PO dengan filter status, vendor, dan rentang tanggal.
 - Ekspor data PO ke CSV.
 - Master data vendor: tambah, ubah, dan hapus sesuai role.
-- Dataset 60 PO sintetis dalam format PDF/PNG dengan ground truth JSON.
+- Dataset v2 berisi 200 PO sintetis dalam format PDF/PNG dengan ground truth JSON.
 - Dokumentasi evaluasi, black-box testing, diagram Mermaid, dan naskah demo.
 
 ## 🧰 Teknologi
@@ -74,7 +74,7 @@ FastAPI
 .
 ├── backend/                 # FastAPI, OCR, ekstraksi, migration, test
 ├── frontend/                # Next.js App Router dan halaman aplikasi
-├── dataset/                 # 60 PO sintetis, PDF/PNG, dan ground truth
+├── dataset/                 # 200 PO sintetis, PDF/PNG, dan ground truth
 ├── docs/                    # evaluasi, diagram, bab skripsi, screenshot
 ├── storage/                 # file upload lokal; diabaikan oleh Git
 ├── docker-compose.yml       # PostgreSQL, backend, dan frontend
@@ -191,7 +191,7 @@ Dokumentasi interaktif seluruh endpoint tersedia melalui Swagger UI pada `/docs`
 
 ## 📊 Hasil evaluasi utama
 
-Angka berikut berasal dari eksekusi dataset dan tidak diestimasi:
+Angka berikut berasal dari eksekusi baseline 60 dokumen dan tidak diestimasi. Dataset v2 sekarang berisi 200 dokumen; evaluasi ulang penuh terhadap 200 dokumen belum diklaim selesai.
 
 | Eksperimen | Hasil |
 |---|---:|

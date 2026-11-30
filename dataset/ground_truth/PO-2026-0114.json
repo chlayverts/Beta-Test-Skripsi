@@ -1,0 +1,41 @@
+{
+  "no_po": "PO-2026-0114",
+  "tanggal_po": "2026-12-10",
+  "vendor": "CV Karya Mandiri",
+  "vendor_alamat": "Jl. Contoh No. 123, Jakarta",
+  "termin_pembayaran": "30 hari setelah invoice",
+  "tanggal_pengiriman": "2026-12-27",
+  "subtotal": 6055000,
+  "ppn": 666050,
+  "total": 6721050,
+  "status": "uploaded",
+  "layout": "banner-tipis",
+  "noise": {
+    "blur": false,
+    "rotasi_derajat": 0,
+    "kontras_rendah": false
+  },
+  "items": [
+    {
+      "nama_barang": "Kursi kerja ergonomis",
+      "qty": 2,
+      "satuan": "unit",
+      "harga_satuan": 1850000,
+      "subtotal": 3700000
+    },
+    {
+      "nama_barang": "Router jaringan dual band",
+      "qty": 3,
+      "satuan": "unit",
+      "harga_satuan": 725000,
+      "subtotal": 2175000
+    },
+    {
+      "nama_barang": "Map folder biru",
+      "qty": 4,
+      "satuan": "pak",
+      "harga_satuan": 45000,
+      "subtotal": 180000
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "no_po": "PO-2026-0110",
+  "tanggal_po": "2026-11-28",
+  "vendor": "CV Sumber Makmur",
+  "vendor_alamat": "Jl. Contoh No. 119, Jakarta",
+  "termin_pembayaran": "30 hari setelah invoice",
+  "tanggal_pengiriman": "2026-12-16",
+  "subtotal": 31755000,
+  "ppn": 0,
+  "total": 31755000,
+  "status": "uploaded",
+  "layout": "dua-kolom-mono",
+  "noise": {
+    "blur": false,
+    "rotasi_derajat": 0,
+    "kontras_rendah": false
+  },
+  "items": [
+    {
+      "nama_barang": "Meja kerja modular",
+      "qty": 6,
+      "satuan": "unit",
+      "harga_satuan": 2750000,
+      "subtotal": 16500000
+    },
+    {
+      "nama_barang": "Kertas A4 80 gsm",
+      "qty": 7,
+      "satuan": "rim",
+      "harga_satuan": 65000,
+      "subtotal": 455000
+    },
+    {
+      "nama_barang": "Kursi kerja ergonomis",
+      "qty": 8,
+      "satuan": "unit",
+      "harga_satuan": 1850000,
+      "subtotal": 14800000
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "no_po": "PO-2026-0178",
+  "tanggal_po": "2027-06-20",
+  "vendor": "UD Berkah Jaya",
+  "vendor_alamat": "Jl. Contoh No. 187, Jakarta",
+  "termin_pembayaran": "50% di muka, 50% setelah pengiriman",
+  "tanggal_pengiriman": "2027-07-06",
+  "subtotal": 8600000,
+  "ppn": 946000,
+  "total": 9546000,
+  "status": "uploaded",
+  "layout": "header-tengah-serif",
+  "noise": {
+    "blur": false,
+    "rotasi_derajat": 0,
+    "kontras_rendah": false
+  },
+  "items": [
+    {
+      "nama_barang": "Map folder biru",
+      "qty": 2,
+      "satuan": "pak",
+      "harga_satuan": 45000,
+      "subtotal": 90000
+    },
+    {
+      "nama_barang": "Meja kerja modular",
+      "qty": 3,
+      "satuan": "unit",
+      "harga_satuan": 2750000,
+      "subtotal": 8250000
+    },
+    {
+      "nama_barang": "Kertas A4 80 gsm",
+      "qty": 4,
+      "satuan": "rim",
+      "harga_satuan": 65000,
+      "subtotal": 260000
+    }
+  ]
+}

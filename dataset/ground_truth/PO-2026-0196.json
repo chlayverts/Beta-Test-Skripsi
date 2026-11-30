@@ -1,0 +1,55 @@
+{
+  "no_po": "PO-2026-0196",
+  "tanggal_po": "2027-08-13",
+  "vendor": "UD Berkah Jaya",
+  "vendor_alamat": "Jl. Contoh No. 205, Jakarta",
+  "termin_pembayaran": "50% di muka, 50% setelah pengiriman",
+  "tanggal_pengiriman": "2027-08-27",
+  "subtotal": 34880000,
+  "ppn": 3836800,
+  "total": 38716800,
+  "status": "uploaded",
+  "layout": "header-kiri-bergaris",
+  "noise": {
+    "blur": false,
+    "rotasi_derajat": 1.2,
+    "kontras_rendah": false
+  },
+  "items": [
+    {
+      "nama_barang": "Router jaringan dual band",
+      "qty": 4,
+      "satuan": "unit",
+      "harga_satuan": 725000,
+      "subtotal": 2900000
+    },
+    {
+      "nama_barang": "Map folder biru",
+      "qty": 5,
+      "satuan": "pak",
+      "harga_satuan": 45000,
+      "subtotal": 225000
+    },
+    {
+      "nama_barang": "Meja kerja modular",
+      "qty": 6,
+      "satuan": "unit",
+      "harga_satuan": 2750000,
+      "subtotal": 16500000
+    },
+    {
+      "nama_barang": "Kertas A4 80 gsm",
+      "qty": 7,
+      "satuan": "rim",
+      "harga_satuan": 65000,
+      "subtotal": 455000
+    },
+    {
+      "nama_barang": "Kursi kerja ergonomis",
+      "qty": 8,
+      "satuan": "unit",
+      "harga_satuan": 1850000,
+      "subtotal": 14800000
+    }
+  ]
+}

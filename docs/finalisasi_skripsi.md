@@ -12,7 +12,8 @@
 
 ## Artefak evaluasi
 
-- [x] CSV evaluasi OCR 60 dokumen.
+- [x] CSV evaluasi OCR baseline 60 dokumen.
+- [ ] Jalankan dan arsipkan evaluasi ulang OCR/ekstraksi untuk seluruh Dataset v2 200 dokumen.
 - [x] CSV evaluasi ekstraksi 240 detail rows.
 - [x] Tabel dan grafik Bab 4.
 - [x] Black-box test 9/9 PASS pada frontend mode demo.

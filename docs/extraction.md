@@ -7,7 +7,7 @@
 - `backend/app/extraction/prompts.py` — prompt `zero_shot`, `few_shot`, dan `indonesian_rules`.
 - `backend/app/extraction/validator.py` — warning aturan subtotal item, subtotal + PPN, qty × harga, dan tanggal.
 - `backend/app/extraction/baseline.py` — baseline OCR + regex/rule-based.
-- `backend/eval/eval_extraction.py` — evaluator 60 dokumen, precision/recall/F1 per field, exact match, waktu proses, dan error.
+- `backend/eval/eval_extraction.py` — evaluator seluruh PNG yang tersedia, dengan precision/recall/F1 per field, exact match, waktu proses, dan error. Output yang tersimpan saat ini adalah baseline 60 dokumen.
 
 ## Konfigurasi provider
 

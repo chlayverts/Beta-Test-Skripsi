@@ -5,7 +5,7 @@
 - `backend/app/ocr/preprocessing.py` menyediakan `PreprocessConfig` dan pipeline OpenCV berurutan: grayscale, median denoise, deskew, dan adaptive threshold. Semua langkah dapat diaktifkan/nonaktifkan melalui parameter boolean.
 - `backend/app/ocr/engines.py` mendefinisikan interface `OCREngine` dan `OCRResult`, dengan adapter `TesseractEngine(lang='ind+eng')` serta `PaddleOCREngine`.
 - `backend/app/ocr/pipeline.py` mendeteksi PDF digital dengan PyMuPDF. Jika `page.get_text()` menghasilkan teks, teks dikembalikan langsung sebagai `source_type=digital_pdf`. PDF scan dirender menjadi gambar lalu diproses oleh engine OCR. File gambar langsung diproses sebagai `source_type=image`.
-- `backend/eval/eval_ocr.py` memakai PNG sintetis agar seluruh 60 dokumen benar-benar melewati OCR; PDF sintetisnya bersifat digital sehingga akan diproses lewat jalur teks langsung PyMuPDF.
+- `backend/eval/eval_ocr.py` memakai PNG sintetis agar setiap dokumen pada dataset yang dipilih benar-benar melewati OCR; PDF sintetisnya bersifat digital sehingga akan diproses lewat jalur teks langsung PyMuPDF. Output yang tersimpan saat ini adalah baseline 60 dokumen.
 
 ## Endpoint
 

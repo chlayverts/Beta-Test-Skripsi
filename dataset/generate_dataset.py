@@ -15,6 +15,7 @@ ROOT = Path(__file__).parent
 PDF = ROOT / 'pdf'; PNG = ROOT / 'png'; GT = ROOT / 'ground_truth'
 for d in (PDF, PNG, GT): d.mkdir(exist_ok=True)
 random.seed(20261128)
+TOTAL_PO = 200
 vendors = ['PT Nusantara Teknologi','CV Sumber Makmur','PT Cipta Sarana Abadi','UD Berkah Jaya','PT Mitra Solusi Digital','CV Karya Mandiri']
 products = [('Laptop bisnis 14 inci', 'unit', 12500000), ('Kertas A4 80 gsm', 'rim', 65000), ('Tinta printer hitam', 'botol', 185000), ('Kursi kerja ergonomis', 'unit', 1850000), ('Kabel HDMI 2 meter', 'unit', 85000), ('Router jaringan dual band', 'unit', 725000), ('Lemari arsip besi', 'unit', 2350000), ('Map folder biru', 'pak', 45000), ('Monitor LED 24 inci', 'unit', 2150000), ('Meja kerja modular', 'unit', 2750000)]
 layouts = [
@@ -56,5 +57,5 @@ def make_po(i):
     if noise['rotasi_derajat']: img=img.rotate(noise['rotasi_derajat'], expand=True, fillcolor='white')
     img.save(PNG/f'{po_no}.png', optimize=True)
     (GT/f'{po_no}.json').write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
-for i in range(60): make_po(i)
-print('Generated 60 PO PDFs, PNGs, and ground truth JSON files.')
+for i in range(TOTAL_PO): make_po(i)
+print(f'Generated {TOTAL_PO} PO PDFs, PNGs, and ground truth JSON files.')

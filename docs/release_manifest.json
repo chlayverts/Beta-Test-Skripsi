@@ -2,12 +2,18 @@
   "project": "Sistem Ekstraksi Purchase Order",
   "release_stage": 9,
   "status": "prototype-ready-for-demo",
+  "dataset": {
+    "version": "v2",
+    "documents": 200,
+    "evaluation_baseline_documents": 60,
+    "full_200_document_evaluation": "PENDING"
+  },
   "verified": {
     "frontend_build": "PASS",
     "frontend_blackbox": "9/9 PASS",
     "backend_compile": "PASS",
     "backend_contract": "4 PASS, 1 BLOCKED",
-    "ocr_tesseract": "60 documents, 0 runtime errors",
+    "ocr_tesseract": "60-document baseline, 0 runtime errors",
     "ocr_paddleocr": "BLOCKED: PaddlePaddle SIGSEGV"
   },
   "documents": [

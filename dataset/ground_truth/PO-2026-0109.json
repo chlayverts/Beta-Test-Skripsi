@@ -1,0 +1,34 @@
+{
+  "no_po": "PO-2026-0109",
+  "tanggal_po": "2026-11-25",
+  "vendor": "PT Nusantara Teknologi",
+  "vendor_alamat": "Jl. Contoh No. 118, Jakarta",
+  "termin_pembayaran": "50% di muka, 50% setelah pengiriman",
+  "tanggal_pengiriman": "2026-12-12",
+  "subtotal": 85750000,
+  "ppn": 9432500,
+  "total": 95182500,
+  "status": "uploaded",
+  "layout": "banner-tipis",
+  "noise": {
+    "blur": false,
+    "rotasi_derajat": 0,
+    "kontras_rendah": true
+  },
+  "items": [
+    {
+      "nama_barang": "Monitor LED 24 inci",
+      "qty": 5,
+      "satuan": "unit",
+      "harga_satuan": 2150000,
+      "subtotal": 10750000
+    },
+    {
+      "nama_barang": "Laptop bisnis 14 inci",
+      "qty": 6,
+      "satuan": "unit",
+      "harga_satuan": 12500000,
+      "subtotal": 75000000
+    }
+  ]
+}
