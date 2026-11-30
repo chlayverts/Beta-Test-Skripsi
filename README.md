@@ -1,31 +1,130 @@
-# Sistem Ekstraksi Purchase Order
+# Beta Test Skripsi — Sistem Ekstraksi Purchase Order
 
-Monorepo skripsi **Implementasi Large Language Model dan Optical Character Recognition untuk Ekstraksi Informasi Purchase Order pada Sistem Administrasi Pengadaan Berbasis Web**. Implementasi ini mengikuti metode prototyping: fondasi database dan dataset sintetis pada Tahap 1, OCR pada Tahap 2, ekstraksi LLM pada Tahap 3, dan prototype alur operasional pada Tahap 4.
+Prototype aplikasi administrasi pengadaan berbasis web untuk mengekstraksi informasi **Purchase Order (PO)** menggunakan **Optical Character Recognition (OCR)** dan **Large Language Model (LLM)**.
 
-## Struktur
+Project ini merupakan implementasi skripsi:
 
-`backend/` berisi REST API FastAPI, model SQLAlchemy, migration Alembic, modul OCR, extractor LLM, validator bisnis, autentikasi JWT, dan seed demo. `frontend/` berisi Next.js App Router + TypeScript + Tailwind dengan halaman login, dashboard, upload, review, daftar PO, dan master vendor. `dataset/` berisi 60 PO sintetis PDF/PNG beserta ground truth JSON. `docs/` menyimpan ERD, catatan evaluasi, dan screenshot dokumentasi. `docker-compose.yml` menjalankan PostgreSQL, backend, dan frontend.
+> **Implementasi Large Language Model dan Optical Character Recognition untuk Ekstraksi Informasi Purchase Order pada Sistem Administrasi Pengadaan Berbasis Web**
+
+Metode pengembangan yang digunakan adalah **Prototyping**. Repository ini mencakup aplikasi, dataset sintetis, evaluasi OCR dan ekstraksi, pengujian, serta dokumentasi Bab 4 dan Bab 5.
+
+> **Status:** prototype fungsional dan siap didemonstrasikan. Project belum diklaim sebagai sistem production-ready.
+
+## Fitur utama
+
+- Autentikasi JWT dengan role **admin** dan **staf pengadaan**.
+- Dashboard jumlah PO berdasarkan status, nilai PO bulan berjalan, dan PO terbaru.
+- Upload PO PDF/PNG dengan pipeline OCR → ekstraksi LLM → validasi aturan bisnis.
+- Dukungan ekstraksi PDF digital menggunakan PyMuPDF dan OCR gambar menggunakan Tesseract/PaddleOCR adapter.
+- Review hasil ekstraksi dengan form yang dapat diedit.
+- Highlight warning validator, termasuk pemeriksaan subtotal item dan total PO.
+- Workflow status `uploaded` → `extracted` → `reviewed` → `approved`.
+- Daftar PO dengan filter status, vendor, dan rentang tanggal.
+- Ekspor data PO ke CSV.
+- Master data vendor: tambah, ubah, dan hapus sesuai role.
+- Dataset 60 PO sintetis dalam format PDF/PNG dengan ground truth JSON.
+- Dokumentasi evaluasi, black-box testing, diagram Mermaid, dan naskah demo.
+
+## Teknologi
+
+| Komponen | Teknologi |
+|---|---|
+| Backend | Python 3.12, FastAPI, SQLAlchemy 2, Alembic, Pydantic |
+| Frontend | Next.js 14, React 18, TypeScript, Tailwind CSS |
+| Database | PostgreSQL |
+| OCR | PyMuPDF, OpenCV, Tesseract, PaddleOCR adapter |
+| Ekstraksi | OpenAI-compatible provider dengan structured JSON output |
+| Auth | JWT dan PBKDF2 password hashing |
+| Testing | Pytest dan Playwright |
+| Deployment lokal | Docker Compose |
+
+## Arsitektur singkat
+
+```text
+Pengguna
+   │
+   ▼
+Next.js + Tailwind
+   │ REST API + JWT
+   ▼
+FastAPI
+   ├── OCR: PyMuPDF / Tesseract / PaddleOCR adapter
+   ├── Ekstraksi: LLM provider + Pydantic schema
+   ├── Validator aturan bisnis
+   └── Workflow review dan approval
+          │
+          ├── PostgreSQL
+          └── Storage file upload
+```
+
+## Struktur repository
+
+```text
+.
+├── backend/                 # FastAPI, OCR, ekstraksi, migration, test
+├── frontend/                # Next.js App Router dan halaman aplikasi
+├── dataset/                 # 60 PO sintetis, PDF/PNG, dan ground truth
+├── docs/                    # evaluasi, diagram, bab skripsi, screenshot
+├── storage/                 # file upload lokal; diabaikan oleh Git
+├── docker-compose.yml       # PostgreSQL, backend, dan frontend
+├── .env.example             # template konfigurasi lokal
+└── README.md
+```
+
+## Persyaratan
+
+Untuk menjalankan melalui Docker:
+
+- Docker Engine dan Docker Compose.
+
+Untuk menjalankan secara lokal:
+
+- Python 3.12.
+- Node.js dan npm.
+- PostgreSQL.
+- Tesseract OCR dengan bahasa `ind` dan `eng`.
+- API key provider LLM yang kompatibel dengan API OpenAI, jika ingin menguji upload nyata.
 
 ## Menjalankan dengan Docker
 
-Salin `.env.example` menjadi `.env`, isi `JWT_SECRET`, dan isi `LLM_API_KEY` bila ingin mencoba upload nyata melalui provider LLM.
+1. Salin konfigurasi contoh dan isi secret lokal:
 
-```bash
-cp .env.example .env
-docker compose up --build
-```
+   ```bash
+   cp .env.example .env
+   ```
 
-Frontend tersedia di `http://localhost:3000`, backend di `http://localhost:8000`, dan Swagger UI di `http://localhost:8000/docs`. PostgreSQL memakai database `po_extraction`, user `po_user`, dan password `po_password`. Setelah service database siap, jalankan seed dari container backend:
+2. Atur minimal `JWT_SECRET`. Isi `LLM_API_KEY`, `LLM_BASE_URL`, dan `LLM_MODEL` jika pipeline LLM akan digunakan.
 
-```bash
-docker compose exec backend python scripts/seed_demo.py
-```
+3. Jalankan seluruh service:
 
-Migration Alembic tetap menjadi sumber perubahan schema. Jika image yang digunakan belum menjalankan migration otomatis, jalankan `docker compose exec backend alembic upgrade head` sebelum seed.
+   ```bash
+   docker compose up --build
+   ```
+
+4. Jika migration belum dijalankan otomatis, jalankan:
+
+   ```bash
+   docker compose exec backend alembic upgrade head
+   ```
+
+5. Isi data demo:
+
+   ```bash
+   docker compose exec backend python scripts/seed_demo.py
+   ```
+
+Alamat service:
+
+- Frontend: <http://localhost:3000>
+- Backend API: <http://localhost:8000>
+- Swagger UI: <http://localhost:8000/docs>
+- PostgreSQL: `localhost:5432`
+
+Konfigurasi database default pada Docker menggunakan database `po_extraction`, user `po_user`, dan password `po_password`. Gunakan nilai berbeda untuk deployment nyata.
 
 ## Menjalankan secara lokal
 
-Backend membutuhkan Python 3.12, Tesseract dengan bahasa `ind` dan `eng`, serta PostgreSQL.
+### Backend
 
 ```bash
 cd backend
@@ -37,6 +136,8 @@ python scripts/seed_demo.py
 uvicorn app.main:app --reload --port 8000
 ```
 
+### Frontend
+
 Pada terminal lain:
 
 ```bash
@@ -45,60 +146,114 @@ npm install
 npm run dev
 ```
 
-Frontend membaca `NEXT_PUBLIC_API_URL` dan default ke `http://localhost:8000`. Bila backend belum aktif, frontend menyediakan mode demo lokal ketika login dengan salah satu akun demo; mode ini memungkinkan alur UI dan screenshot didemokan tanpa mengarang respons API.
+Frontend membaca `NEXT_PUBLIC_API_URL` dan secara default menggunakan `http://localhost:8000`. Jika backend belum aktif, beberapa alur UI dapat didemokan melalui mode demo lokal.
 
 ## Akun demo
 
-| Peran | Email | Kata sandi | Hak akses |
+Akun berikut digunakan untuk demonstrasi lokal setelah seed dijalankan:
+
+| Role | Email | Password | Hak akses |
 |---|---|---|---|
-| Admin | `admin@po.local` | `admin123` | Semua operasi termasuk hapus vendor dan PO |
-| Staf pengadaan | `staf@po.local` | `staf123` | Upload, review, approve, dan kelola vendor |
+| Admin | `admin@po.local` | `admin123` | Seluruh operasi, termasuk penghapusan |
+| Staf pengadaan | `staf@po.local` | `staf123` | Upload, review, approve, dan vendor |
 
-## Kontrak endpoint Tahap 4
+Ganti password dan `JWT_SECRET` sebelum deployment. Jangan menyimpan `.env` atau API key ke Git.
 
-Autentikasi menggunakan `POST /api/auth/login` dengan body JSON `{email,password}` dan bearer JWT. `GET /api/auth/me` mengembalikan pengguna aktif. Dashboard tersedia pada `GET /api/dashboard/summary`.
+## Endpoint utama
 
-Alur dokumen menggunakan `POST /api/purchase-orders/upload` (multipart `file`) untuk menyimpan file, menjalankan OCR, memanggil extractor LLM, memvalidasi business rules, lalu menyimpan PO berstatus `extracted`. `GET /api/purchase-orders` menerima filter `status`, `vendor`, `tanggal_mulai`, `tanggal_akhir`, dan `limit`. Detail ada di `GET /api/purchase-orders/{id}`. Hasil review diperbarui melalui `PATCH /api/purchase-orders/{id}`, persetujuan melalui `POST /api/purchase-orders/{id}/approve`, dan penghapusan melalui `DELETE /api/purchase-orders/{id}`; penghapusan dibatasi untuk admin. `GET /api/purchase-orders/export.csv` mengekspor data.
+| Method | Endpoint | Keterangan |
+|---|---|---|
+| `POST` | `/api/auth/login` | Login dan memperoleh JWT |
+| `GET` | `/api/auth/me` | Pengguna aktif |
+| `GET` | `/api/dashboard/summary` | Ringkasan dashboard |
+| `POST` | `/api/purchase-orders/upload` | Upload dan proses PO |
+| `GET` | `/api/purchase-orders` | Daftar dan filter PO |
+| `GET` | `/api/purchase-orders/{id}` | Detail PO |
+| `PATCH` | `/api/purchase-orders/{id}` | Simpan hasil review |
+| `POST` | `/api/purchase-orders/{id}/approve` | Approve PO |
+| `DELETE` | `/api/purchase-orders/{id}` | Hapus PO, khusus admin |
+| `GET` | `/api/purchase-orders/export.csv` | Ekspor CSV |
+| `GET/POST` | `/api/vendors` | Daftar atau tambah vendor |
+| `PATCH/DELETE` | `/api/vendors/{id}` | Ubah atau hapus vendor |
 
-Master vendor memakai `GET/POST /api/vendors`, `PATCH /api/vendors/{id}`, dan `DELETE /api/vendors/{id}`. Semua mutation memvalidasi role di server, bukan mempercayai UI. File upload lokal disajikan melalui path `/storage/uploads/...`; pada deployment produksi, direktori ini sebaiknya diganti object storage durable.
+Dokumentasi interaktif seluruh endpoint tersedia melalui Swagger UI pada `/docs`.
 
-## Fitur frontend
+## Hasil evaluasi utama
 
-Dashboard menampilkan jumlah PO per status, total nilai PO bulan berjalan, dan PO terbaru. Upload menyediakan alternatif keyboard untuk drag-and-drop, progress upload, dan status pipeline. Review menggunakan split pane: preview dokumen di kiri, form editable di kanan; warning validator diberi latar amber, ikon teks, dan penjelasan. Daftar PO menyediakan filter status/vendor/bulan dan ekspor CSV. Master vendor menyediakan form create demo dan kartu data vendor. Semua form memiliki label, focus state, live region untuk status, dan dukungan reduced motion.
+Angka berikut berasal dari eksekusi dataset dan tidak diestimasi:
 
-## Dataset dan evaluasi sebelumnya
+| Eksperimen | Hasil |
+|---|---:|
+| Tesseract tanpa preprocessing — CER | `0,55533876` |
+| Tesseract dengan preprocessing — CER | `0,54039858` |
+| Regex/rule-based — macro-F1 | `0,602493` |
+| LLM zero-shot — macro-F1 | `0,945000` |
+| LLM few-shot — macro-F1 | `0,945000` |
+| LLM aturan Bahasa Indonesia — macro-F1 | `0,928333` |
+| Exact match terbaik | `25/60` dokumen |
+| Black-box frontend | `9/9 PASS` |
+| Backend contract test | `4 PASS`, `1 BLOCKED` |
 
-Untuk membuat ulang dataset sintetis:
+PaddleOCR belum memiliki metrik valid karena runtime PaddlePaddle mengalami SIGSEGV pada environment pengujian. PostgreSQL integration test dan provider LLM end-to-end juga berstatus **BLOCKED** ketika dependency staging tidak tersedia. Skor SUS belum dicantumkan karena belum ada respons responden.
+
+## Menjalankan pengujian
+
+### Frontend build
+
+```bash
+cd frontend
+npm run build
+```
+
+### Backend compile dan contract test
+
+```bash
+cd backend
+python3 -m compileall -q app scripts
+pip install -r requirements-dev.txt
+pytest -q tests/test_api_integration.py -rs
+```
+
+Integration test PostgreSQL memerlukan environment staging dan `TEST_DATABASE_URL`. Status PASS dan BLOCKED harus dilaporkan terpisah; ketiadaan database bukan hasil PASS.
+
+### Membuat ulang dataset
 
 ```bash
 cd dataset
 python3 generate_dataset.py
 ```
 
-Hasil evaluasi OCR berada di `backend/eval/results/ocr_summary.csv` dan evaluasi ekstraksi di `backend/eval/extraction_results/extraction_summary.csv`. Angka evaluasi Tahap 2–3 pada dokumentasi dipertahankan apa adanya dari eksekusi sebelumnya; PaddleOCR dicatat unavailable saat runtime sandbox mengalami SIGSEGV, tanpa mengarang metrik.
+Hasil evaluasi tersimpan di:
 
-## Screenshot dokumentasi
+- `backend/eval/results/`
+- `backend/eval/extraction_results/`
+- `docs/evaluation/`
 
-Lima screenshot prototype berada di [`docs/screenshots/`](docs/screenshots/): login, dashboard, upload, review, dan daftar purchase order. Screenshot direkam pada mode demo lokal agar dapat direproduksi tanpa kredensial provider LLM.
+## Dokumentasi skripsi
 
-## Tahap 5 — Pengujian untuk skripsi
+- [Bab 4 — Hasil dan Pembahasan](docs/bab4_hasil_dan_pembahasan.md) · [PDF](docs/bab4_hasil_dan_pembahasan.pdf)
+- [Bab 5 — Kesimpulan dan Saran](docs/bab5_kesimpulan_dan_saran.md) · [PDF](docs/bab5_kesimpulan_dan_saran.pdf)
+- [Black-box testing](docs/black_box_testing.md)
+- [Ringkasan hasil testing](docs/testing/blackbox_results.md)
+- [Evaluasi OCR dan ekstraksi](docs/evaluation/)
+- [Diagram sistem Mermaid](docs/diagrams.md)
+- [ERD](docs/erd.md)
+- [Keterbatasan sistem](docs/limitations.md)
+- [Kuesioner SUS Bahasa Indonesia](docs/sus_questionnaire.md)
+- [Script penghitung SUS](docs/sus_score.py)
+- [Checklist finalisasi](docs/finalisasi_skripsi.md)
+- [Status release Tahap 9](docs/tahap9_final_release.md)
+- [Naskah demo sidang](docs/demo_script.md)
+- [Screenshot prototype](docs/screenshots/)
 
-Dokumen black-box testing dan tabel hasil aktual tersedia pada [`docs/black_box_testing.md`](docs/black_box_testing.md) dan [`docs/testing/blackbox_results.md`](docs/testing/blackbox_results.md). Suite Playwright terakhir menghasilkan 9/9 PASS untuk alur frontend mode demo. Template kuesioner SUS Bahasa Indonesia, template CSV Google Forms, dan skrip penghitung skor tersedia pada [`docs/sus_questionnaire.md`](docs/sus_questionnaire.md), [`docs/sus_template.csv`](docs/sus_template.csv), dan [`docs/sus_score.py`](docs/sus_score.py). Skor SUS belum dilaporkan karena belum ada responden manusia.
+## Keamanan dan batasan
 
-Ringkasan evaluasi aktual OCR dan ekstraksi, tabel CSV Bab 4, serta grafik tersedia pada [`docs/evaluation/`](docs/evaluation/). Empat diagram Mermaid berada pada [`docs/diagrams.md`](docs/diagrams.md), sementara keterbatasan sistem ditulis pada [`docs/limitations.md`](docs/limitations.md). Ringkasan navigasi artefak Tahap 5 tersedia pada [`docs/tahap5.md`](docs/tahap5.md).
+- `.env`, secret, file upload lokal, dependency, cache, dan output build diabaikan melalui [`.gitignore`](.gitignore).
+- File upload lokal disimpan pada storage lokal untuk kebutuhan prototype. Deployment produksi sebaiknya menggunakan object storage durable.
+- Provider LLM harus dipasang melalui environment variable dan tidak boleh ditulis langsung di source code.
+- Hasil ekstraksi harus tetap melalui review manusia karena exact match belum mencapai 100%.
+- Repository ini dibuat untuk kebutuhan akademik dan demonstrasi prototype, bukan sebagai konfigurasi production tanpa hardening tambahan.
 
-## Tahap 6 — Integrasi dan pengujian API
+## Lisensi
 
-Contract test backend tersedia pada [`backend/tests/test_api_integration.py`](backend/tests/test_api_integration.py) dan dapat dijalankan dengan `pytest`. Hasil terbaru adalah 4 test PASS dan 1 test integration BLOCKED karena sandbox tidak menyediakan PostgreSQL. Detail status, perintah staging, dan hardening upload/API tersedia pada [`docs/tahap6_integration.md`](docs/tahap6_integration.md). Gunakan `backend/requirements-dev.txt` untuk memasang dependency pengujian.
-
-## Tahap 7 — Bab 4 hasil dan pembahasan
-
-Narasi siap masuk skripsi, tabel hasil OCR/ekstraksi, analisis exact match, pembahasan validator, hasil black-box, status contract test, dan catatan SUS tersedia pada [`docs/bab4_hasil_dan_pembahasan.md`](docs/bab4_hasil_dan_pembahasan.md). Seluruh angka dibedakan berdasarkan sumber bukti aktual; skor SUS belum dicantumkan karena belum ada responden.
-
-## Tahap 8 — Bab 5 dan finalisasi
-
-Kesimpulan, keterbatasan, saran pengembangan, dan pernyataan kesiapan prototype tersedia pada [`docs/bab5_kesimpulan_dan_saran.md`](docs/bab5_kesimpulan_dan_saran.md). Checklist finalisasi kode, pengujian, dokumen, dan persiapan demo tersedia pada [`docs/finalisasi_skripsi.md`](docs/finalisasi_skripsi.md).
-
-## Tahap 9 — Finalisasi dan rehearsal sidang
-
-Tidak ada batas jumlah tahap yang ditetapkan Manus; penomoran hanya cara mengelompokkan pekerjaan. Tahap 9 ditetapkan sebagai finalisasi prototype dan rehearsal sidang. Status release, blocker, dan pemeriksaan akhir tersedia pada [`docs/tahap9_final_release.md`](docs/tahap9_final_release.md), sementara urutan demo 5–7 menit tersedia pada [`docs/demo_script.md`](docs/demo_script.md). Manifest artefak release tersedia pada [`docs/release_manifest.json`](docs/release_manifest.json).
+Belum ada lisensi open-source yang ditetapkan. Repository ini digunakan untuk project skripsi dan demonstrasi akademik.
