@@ -380,6 +380,39 @@ pytest -q tests/test_api_integration.py -rs
 
 Integration test PostgreSQL memerlukan environment staging dan `TEST_DATABASE_URL`. Status PASS dan BLOCKED harus dilaporkan terpisah; ketiadaan database bukan hasil PASS.
 
+### Automated testing penuh dengan Docker
+
+File [`docker-compose.test.yml`](docker-compose.test.yml) menyediakan environment test terisolasi yang terdiri dari PostgreSQL sementara, backend test, frontend test, dan container Playwright Chromium. Database memakai `tmpfs`, sehingga data test otomatis hilang ketika container dihentikan.
+
+Jalankan dari root repository:
+
+```bash
+docker compose -f docker-compose.test.yml up --build --exit-code-from e2e-tests e2e-tests
+```
+
+Perintah tersebut akan menjalankan urutan berikut:
+
+1. Menyalakan PostgreSQL test dan menunggu healthcheck.
+2. Menjalankan migration, Python compile check, dan backend Pytest.
+3. Menyalakan Next.js frontend test.
+4. Menunggu halaman login siap.
+5. Menginstal Playwright di container test dan menjalankan 9 skenario black-box menggunakan Chromium.
+6. Menulis hasil black-box ke `docs/testing/blackbox_results.json` dan `docs/testing/blackbox_results.md`.
+
+Pada Windows PowerShell, command-nya sama:
+
+```powershell
+docker compose -f docker-compose.test.yml up --build --exit-code-from e2e-tests e2e-tests
+```
+
+Testing dianggap berhasil jika command berakhir dengan exit code `0`, backend test tidak gagal, dan output black-box menunjukkan `BLACKBOX 9/9 PASS`. Untuk membersihkan container dan network test:
+
+```bash
+docker compose -f docker-compose.test.yml down --volumes --remove-orphans
+```
+
+Compose test ini menjalankan seluruh test yang sudah tersedia di repository. Test database yang ada saat ini masih berupa guard yang memastikan `TEST_DATABASE_URL` tersedia, sedangkan pengujian persistence upload dan provider LLM nyata tetap memerlukan test case integrasi tambahan serta API key provider. Karena itu hasil tersebut tidak boleh ditulis sebagai bukti bahwa pipeline LLM end-to-end telah lulus.
+
 ### Membuat ulang dataset
 
 ```bash
