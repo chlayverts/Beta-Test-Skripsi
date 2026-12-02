@@ -154,6 +154,7 @@ Template lengkap tersedia pada [`.env.example`](.env.example). Untuk Docker Comp
 | `LLM_TIMEOUT_SECONDS` | LLM | Timeout request LLM dalam detik, default `120` |
 | `OPENAI_API_KEY` | Fallback opsional | API key fallback jika `LLM_API_KEY` kosong |
 | `OPENAI_API_BASE` | Fallback opsional | Base URL fallback jika `LLM_BASE_URL` kosong |
+| `PADDLEOCR_ENABLE_MKLDNN` | Opsional | `false` secara default untuk stabilitas CPU; gunakan `true` hanya saat benchmark oneDNN |
 | `TEST_DATABASE_URL` | Testing | URL database khusus integration test PostgreSQL; disediakan oleh `docker-compose.test.yml` |
 
 Prioritas konfigurasi LLM adalah `LLM_API_KEY` di atas `OPENAI_API_KEY`, dan `LLM_BASE_URL` di atas `OPENAI_API_BASE`. Jika seluruh API key kosong, aplikasi tetap dapat berjalan untuk login, dashboard demo, dan fitur yang tidak memanggil provider LLM, tetapi upload nyata yang membutuhkan ekstraksi LLM akan gagal dengan pesan konfigurasi.
