@@ -27,8 +27,8 @@ RUN python -m pip install --upgrade pip setuptools wheel \
     && python -m pip install -r requirements.txt \
     && python -m pip check
 
-# Fail the image build early if the Python 3.13 OCR stack cannot import.
-RUN python -c "import cv2, paddle; from paddleocr import PaddleOCR; print('cv2', cv2.__version__); print('paddle', paddle.__version__); print('PaddleOCR import OK')"
+# Fail the image build early if the Python 3.13 OCR stack cannot import or the pinned versions drift.
+RUN python -c "import importlib.metadata as m; import cv2, paddle; from paddleocr import PaddleOCR; expected={'opencv-contrib-python':'4.10.0.84','paddleocr':'3.7.0','paddlex':'3.7.2','paddlepaddle':'3.2.2'}; actual={name:m.version(name) for name in expected}; assert actual == expected, (actual, expected); print('OCR dependency smoke test OK', actual, 'cv2=', cv2.__version__, 'paddle=', paddle.__version__)"
 
 COPY . .
 
