@@ -1,9 +1,9 @@
 # Sistem Ekstraksi Informasi Purchase Order (LLM & OCR)
 
 ![Status](https://img.shields.io/badge/status-prototype%20ready%20for%20demo-success)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-REST%20API-009688?logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-14-000000?logo=nextdotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-database-4169E1?logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 
@@ -40,8 +40,8 @@ Metode pengembangan yang digunakan adalah **Prototyping**. Repository ini mencak
 
 | Komponen | Teknologi |
 |---|---|
-| Backend | Python 3.12, FastAPI, SQLAlchemy 2, Alembic, Pydantic |
-| Frontend | Next.js 14, React 18, TypeScript, Tailwind CSS |
+| Backend | Python 3.13, FastAPI, SQLAlchemy 2, Alembic, Pydantic |
+| Frontend | Node.js 22, Next.js 16, React 19.2, TypeScript, Tailwind CSS |
 | Database | PostgreSQL |
 | OCR | PyMuPDF, OpenCV, Tesseract, PaddleOCR adapter |
 | Ekstraksi | OpenAI-compatible provider dengan structured JSON output |
@@ -90,8 +90,8 @@ Untuk menjalankan melalui Docker:
 
 Untuk menjalankan secara lokal:
 
-- Python 3.12.
-- Node.js dan npm.
+- Python 3.13.
+- Node.js 22 dan npm.
 - PostgreSQL.
 - Tesseract OCR dengan bahasa `ind` dan `eng`.
 - API key provider LLM yang kompatibel dengan API OpenAI, jika ingin menguji upload nyata.
