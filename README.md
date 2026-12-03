@@ -77,7 +77,8 @@ FastAPI
 ├── dataset/                 # 200 PO sintetis, PDF/PNG, dan ground truth
 ├── docs/                    # evaluasi, diagram, bab skripsi, screenshot
 ├── storage/                 # file upload lokal; diabaikan oleh Git
-├── docker-compose.yml       # PostgreSQL, backend, dan frontend
+├── docker-compose.yml       # PostgreSQL, backend, dan frontend untuk development
+├── docker-compose.prod.yml  # Compose deployment tanpa source mount/hot reload
 ├── .env.example             # template konfigurasi lokal
 └── README.md
 ```
@@ -144,6 +145,8 @@ Template lengkap tersedia pada [`.env.example`](.env.example). Untuk Docker Comp
 | `POSTGRES_PASSWORD` | Docker | Password PostgreSQL lokal, default `po_password`; ganti untuk deployment nyata |
 | `DATABASE_URL` | Lokal/backend | URL koneksi SQLAlchemy, misalnya `postgresql+psycopg://po_user:po_password@localhost:5432/po_extraction` |
 | `NEXT_PUBLIC_API_URL` | Frontend | URL backend yang dipanggil browser, default `http://localhost:8000` |
+| `BACKEND_PORT` | Opsional | Port host untuk backend pada Compose production, default `8000` |
+| `FRONTEND_PORT` | Opsional | Port host untuk frontend pada Compose production, default `3000` |
 | `JWT_SECRET` | Ya untuk deployment | Secret penandatangan JWT; gunakan nilai panjang dan acak |
 | `UPLOAD_DIR` | Opsional | Direktori penyimpanan file upload, default `./storage/uploads` saat lokal |
 | `CORS_ORIGINS` | Opsional | Daftar origin frontend dipisahkan koma, misalnya `http://localhost:3000` |
@@ -160,6 +163,62 @@ Template lengkap tersedia pada [`.env.example`](.env.example). Untuk Docker Comp
 Prioritas konfigurasi LLM adalah `LLM_API_KEY` di atas `OPENAI_API_KEY`, dan `LLM_BASE_URL` di atas `OPENAI_API_BASE`. Jika seluruh API key kosong, aplikasi tetap dapat berjalan untuk login, dashboard demo, dan fitur yang tidak memanggil provider LLM, tetapi upload nyata yang membutuhkan ekstraksi LLM akan gagal dengan pesan konfigurasi.
 
 Untuk deployment produksi, jangan gunakan password PostgreSQL atau JWT secret default. Batasi `CORS_ORIGINS` ke domain frontend yang benar-benar digunakan dan gunakan object storage durable untuk `UPLOAD_DIR`.
+
+### Deployment dengan Docker Compose production
+
+File `docker-compose.yml` ditujukan untuk development dan masih menggunakan bind mount serta hot reload. Untuk deployment, gunakan `docker-compose.prod.yml`. Compose production membangun frontend Next.js, menjalankan backend tanpa `--reload`, tidak memasang source code repository ke container, menjalankan migration saat backend start, serta menggunakan healthcheck dan volume persisten.
+
+1. Salin template environment dan isi nilai production:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+2. Ubah minimal nilai berikut di `.env`:
+
+   ```env
+   POSTGRES_PASSWORD=password-database-kuat
+   JWT_SECRET=secret-jwt-acak-yang-panjang
+   CORS_ORIGINS=http://localhost:3000
+   NEXT_PUBLIC_API_URL=http://localhost:8000
+   ```
+
+   Untuk domain publik, ganti `CORS_ORIGINS` dan `NEXT_PUBLIC_API_URL` dengan URL yang dapat diakses browser pengguna. Jangan commit `.env`.
+
+3. Validasi konfigurasi sebelum start:
+
+   ```bash
+   docker compose --env-file .env -f docker-compose.prod.yml config
+   ```
+
+4. Build dan jalankan service di background:
+
+   ```bash
+   docker compose --env-file .env -f docker-compose.prod.yml up -d --build
+   ```
+
+5. Periksa status dan healthcheck:
+
+   ```bash
+   docker compose --env-file .env -f docker-compose.prod.yml ps
+   docker compose --env-file .env -f docker-compose.prod.yml logs -f backend
+   ```
+
+   Deployment dianggap siap jika `db`, `backend`, dan `frontend` berstatus `Up` serta healthcheck backend/frontend menunjukkan `healthy`.
+
+6. Isi seed demo hanya jika diperlukan:
+
+   ```bash
+   docker compose --env-file .env -f docker-compose.prod.yml exec backend python scripts/seed_demo.py
+   ```
+
+   Untuk menghentikan service tanpa menghapus data:
+
+   ```bash
+   docker compose --env-file .env -f docker-compose.prod.yml down
+   ```
+
+   Jangan menggunakan `down -v` kecuali memang ingin menghapus database dan file upload yang tersimpan pada volume Docker.
 
 ## Menjalankan di Windows PowerShell
 
