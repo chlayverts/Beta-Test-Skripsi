@@ -28,6 +28,7 @@ services:
       LLM_MODEL: test-model
       LLM_API_KEY: ""
       LLM_BASE_URL: ""
+      PADDLEOCR_ENABLE_MKLDNN: "false"
     volumes:
       - ./backend:/app
       - ./dataset:/dataset:ro

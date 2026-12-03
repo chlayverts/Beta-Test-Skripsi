@@ -1,5 +1,6 @@
 from abc import ABC, abstractmethod
 from dataclasses import dataclass
+import os
 from pathlib import Path
 from typing import Any
 
@@ -64,11 +65,13 @@ class PaddleOCREngine(OCREngine):
     def __init__(self, lang: str = 'en'):
         try:
             from paddleocr import PaddleOCR
+            enable_mkldnn = os.getenv('PADDLEOCR_ENABLE_MKLDNN', 'false').lower() in {'1', 'true', 'yes', 'on'}
             self._ocr = PaddleOCR(
                 lang=lang,
                 use_doc_orientation_classify=False,
                 use_doc_unwarping=False,
                 use_textline_orientation=False,
+                enable_mkldnn=enable_mkldnn,
             )
         except ImportError as exc:
             raise RuntimeError('paddleocr/paddlepaddle belum terpasang') from exc
