@@ -220,6 +220,27 @@ File `docker-compose.yml` ditujukan untuk development dan masih menggunakan bind
 
    Jangan menggunakan `down -v` kecuali memang ingin menghapus database dan file upload yang tersimpan pada volume Docker.
 
+#### Deployment otomatis di Windows
+
+Script [`scripts/deploy-docker.ps1`](scripts/deploy-docker.ps1) mengotomatisasi pemeriksaan Docker, validasi `.env`, validasi Compose, build image, startup service, penantian healthcheck, dan opsi seed demo. Tetap diperlukan satu kali pengisian secret pada `.env`; script sengaja berhenti jika masih menggunakan nilai contoh.
+
+```powershell
+Set-ExecutionPolicy -Scope Process Bypass
+.\scripts\deploy-docker.ps1
+```
+
+Untuk sekaligus mengisi data demo:
+
+```powershell
+.\scripts\deploy-docker.ps1 -SeedDemo
+```
+
+Untuk build ulang tanpa cache:
+
+```powershell
+.\scripts\deploy-docker.ps1 -NoCache
+```
+
 ## Menjalankan di Windows PowerShell
 
 Panduan ini ditujukan untuk Windows 10/11 dengan Docker Desktop yang sudah terpasang dan sedang berjalan.
